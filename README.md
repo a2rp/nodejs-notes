@@ -1,4 +1,4 @@
-﻿# Node.js Notes  Beginner-friendly Node.js study notes with original explanations, practical examples, and solved exercises and coding challenges. The path covers Node.js fundamentals, Express, databases, testing, production operations, and optional hardware projects.  **Course size:** 130 of 134 planned chapters.
+﻿# Node.js Notes  Beginner-friendly Node.js study notes with original explanations, practical examples, and solved exercises and coding challenges. The path covers Node.js fundamentals, Express, databases, testing, production operations, and optional hardware projects.  **Course size:** 131 of 134 planned chapters.
 - [Chapter 001 - Follow the Node.js Learning Roadmap](./chapters/001-follow-the-nodejs-learning-roadmap.md)
 - [Chapter 002 - Understand Node.js](./chapters/002-understand-nodejs.md)
 - [Chapter 003 - Set Up Node.js](./chapters/003-set-up-nodejs.md)
@@ -129,3 +129,4 @@
 - [Chapter 128 - Choose a Node.js Coding Workspace](./chapters/128-choose-a-nodejs-coding-workspace.md)
 - [Chapter 129 - Create a Node.js Server](./chapters/129-create-a-nodejs-server.md)
 - [Chapter 130 - Check Your Knowledge with a Quiz](./chapters/130-check-your-knowledge-with-a-quiz.md)
+- [Chapter 131 - Practice with Solved Exercises](./chapters/131-practice-with-solved-exercises.md)
