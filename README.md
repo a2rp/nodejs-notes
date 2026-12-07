@@ -1,4 +1,4 @@
-﻿# Node.js Notes  Beginner-friendly Node.js study notes with original explanations, practical examples, and solved exercises and coding challenges. The path covers Node.js fundamentals, Express, databases, testing, production operations, and optional hardware projects.  **Course size:** 112 of 134 planned chapters.
+﻿# Node.js Notes  Beginner-friendly Node.js study notes with original explanations, practical examples, and solved exercises and coding challenges. The path covers Node.js fundamentals, Express, databases, testing, production operations, and optional hardware projects.  **Course size:** 113 of 134 planned chapters.
 - [Chapter 001 - Follow the Node.js Learning Roadmap](./chapters/001-follow-the-nodejs-learning-roadmap.md)
 - [Chapter 002 - Understand Node.js](./chapters/002-understand-nodejs.md)
 - [Chapter 003 - Set Up Node.js](./chapters/003-set-up-nodejs.md)
@@ -111,3 +111,4 @@
 - [Chapter 110 - Use Worker Threads Correctly](./chapters/110-use-worker-threads-correctly.md)
 - [Chapter 111 - Encrypt with Cipher APIs](./chapters/111-encrypt-with-cipher-apis.md)
 - [Chapter 112 - Decrypt with Decipher APIs](./chapters/112-decrypt-with-decipher-apis.md)
+- [Chapter 113 - Exchange Keys with Diffie-Hellman](./chapters/113-exchange-keys-with-diffie-hellman.md)
