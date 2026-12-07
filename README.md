@@ -1,4 +1,4 @@
-﻿# Node.js Notes  Beginner-friendly Node.js study notes with original explanations, practical examples, and solved exercises and coding challenges. The path covers Node.js fundamentals, Express, databases, testing, production operations, and optional hardware projects.  **Course size:** 96 of 134 planned chapters.
+﻿# Node.js Notes  Beginner-friendly Node.js study notes with original explanations, practical examples, and solved exercises and coding challenges. The path covers Node.js fundamentals, Express, databases, testing, production operations, and optional hardware projects.  **Course size:** 97 of 134 planned chapters.
 - [Chapter 001 - Follow the Node.js Learning Roadmap](./chapters/001-follow-the-nodejs-learning-roadmap.md)
 - [Chapter 002 - Understand Node.js](./chapters/002-understand-nodejs.md)
 - [Chapter 003 - Set Up Node.js](./chapters/003-set-up-nodejs.md)
@@ -95,3 +95,4 @@
 - [Chapter 094 - Use the VM Module Carefully](./chapters/094-use-the-vm-module-carefully.md)
 - [Chapter 095 - Configure TLS Connections](./chapters/095-configure-tls-connections.md)
 - [Chapter 096 - Build TCP Connections](./chapters/096-build-tcp-connections.md)
+- [Chapter 097 - Compress Data with Zlib](./chapters/097-compress-data-with-zlib.md)
