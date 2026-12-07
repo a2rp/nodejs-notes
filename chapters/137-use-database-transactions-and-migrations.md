@@ -1,6 +1,6 @@
 # Chapter 137 - Use Database Transactions and Migrations
 
-| Previous: [Chapter 136 - Queue Background Jobs and Cache Results](./136-queue-background-jobs-and-cache-results.md) | [Course home](../README.md) | Next: See the course home for the next production chapter |
+| Previous: [Chapter 136 - Queue Background Jobs and Cache Results](./136-queue-background-jobs-and-cache-results.md) | [Course home](../README.md) | Next: [Chapter 138 - Profile and Diagnose Node.js Applications](./138-profile-and-diagnose-nodejs.md) |
 
 **Section:** Database applications and production operations  
 **Prerequisites:** SQL tables, parameterized queries, connection pools, and JavaScript promises  
@@ -189,4 +189,4 @@ Implement a transfer that cannot debit more than the available balance. Then pla
 - Migrations make schema history reviewable and repeatable.
 - Plan for MySQL DDL behavior, partial failures, data backfills, and compatible deployments.
 
-| Previous: [Chapter 136 - Queue Background Jobs and Cache Results](./136-queue-background-jobs-and-cache-results.md) | [Course home](../README.md) | Next: See the course home for the next production chapter |
+| Previous: [Chapter 136 - Queue Background Jobs and Cache Results](./136-queue-background-jobs-and-cache-results.md) | [Course home](../README.md) | Next: [Chapter 138 - Profile and Diagnose Node.js Applications](./138-profile-and-diagnose-nodejs.md) |

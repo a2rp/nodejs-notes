@@ -1,4 +1,4 @@
-﻿# Node.js Notes  Beginner-friendly Node.js study notes with original explanations, practical examples, and solved exercises and coding challenges. The path covers Node.js fundamentals, Express, databases, testing, production operations, and optional hardware projects.  **Course size:** 137 of 139 planned chapters.
+﻿# Node.js Notes  Beginner-friendly Node.js study notes with original explanations, practical examples, and solved exercises and coding challenges. The path covers Node.js fundamentals, Express, databases, testing, production operations, and optional hardware projects.  **Course size:** 138 of 139 planned chapters.
 - [Chapter 001 - Follow the Node.js Learning Roadmap](./chapters/001-follow-the-nodejs-learning-roadmap.md)
 - [Chapter 002 - Understand Node.js](./chapters/002-understand-nodejs.md)
 - [Chapter 003 - Set Up Node.js](./chapters/003-set-up-nodejs.md)
@@ -136,3 +136,4 @@
 - [Chapter 135 - Harden Express APIs with Validation and Rate Limits](./chapters/135-harden-express-apis.md)
 - [Chapter 136 - Queue Background Jobs and Cache Results](./chapters/136-queue-background-jobs-and-cache-results.md)
 - [Chapter 137 - Use Database Transactions and Migrations](./chapters/137-use-database-transactions-and-migrations.md)
+- [Chapter 138 - Profile and Diagnose Node.js Applications](./chapters/138-profile-and-diagnose-nodejs.md)
