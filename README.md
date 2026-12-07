@@ -1,4 +1,4 @@
-﻿# Node.js Notes  Beginner-friendly Node.js study notes with original explanations, practical examples, and solved exercises and coding challenges. The path covers Node.js fundamentals, Express, databases, testing, production operations, and optional hardware projects.  **Course size:** 105 of 134 planned chapters.
+﻿# Node.js Notes  Beginner-friendly Node.js study notes with original explanations, practical examples, and solved exercises and coding challenges. The path covers Node.js fundamentals, Express, databases, testing, production operations, and optional hardware projects.  **Course size:** 106 of 134 planned chapters.
 - [Chapter 001 - Follow the Node.js Learning Roadmap](./chapters/001-follow-the-nodejs-learning-roadmap.md)
 - [Chapter 002 - Understand Node.js](./chapters/002-understand-nodejs.md)
 - [Chapter 003 - Set Up Node.js](./chapters/003-set-up-nodejs.md)
@@ -104,3 +104,4 @@
 - [Chapter 103 - Build a Flowing LED Pattern](./chapters/103-build-a-flowing-led-pattern.md)
 - [Chapter 104 - Connect a Pi Web Server to WebSockets](./chapters/104-connect-a-pi-web-server-to-websockets.md)
 - [Chapter 105 - Control an RGB LED over WebSockets](./chapters/105-control-an-rgb-led-over-websockets.md)
+- [Chapter 106 - Choose Raspberry Pi Components](./chapters/106-choose-raspberry-pi-components.md)
