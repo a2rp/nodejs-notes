@@ -1,6 +1,6 @@
 # Chapter 136 - Queue Background Jobs and Cache Results
 
-| Previous: [Chapter 135 - Harden Express APIs with Validation and Rate Limits](./135-harden-express-apis.md) | [Course home](../README.md) | Next: See the course home for the next production chapter |
+| Previous: [Chapter 135 - Harden Express APIs with Validation and Rate Limits](./135-harden-express-apis.md) | [Course home](../README.md) | Next: [Chapter 137 - Use Database Transactions and Migrations](./137-use-database-transactions-and-migrations.md) |
 
 **Section:** Production operations and performance  
 **Prerequisites:** Express routes, asynchronous functions, databases, and basic deployment concepts  
@@ -191,4 +191,4 @@ Design an API that reads product details quickly and schedules a stock-low notif
 - Monitor queue age, failures, cache hit rate, and dependency load.
 - Keep job payloads small and cache keys scoped to every input that changes the result.
 
-| Previous: [Chapter 135 - Harden Express APIs with Validation and Rate Limits](./135-harden-express-apis.md) | [Course home](../README.md) | Next: See the course home for the next production chapter |
+| Previous: [Chapter 135 - Harden Express APIs with Validation and Rate Limits](./135-harden-express-apis.md) | [Course home](../README.md) | Next: [Chapter 137 - Use Database Transactions and Migrations](./137-use-database-transactions-and-migrations.md) |
