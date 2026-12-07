@@ -1,4 +1,4 @@
-﻿# Node.js Notes  Beginner-friendly Node.js study notes with original explanations, practical examples, and solved exercises and coding challenges. The path covers Node.js fundamentals, Express, databases, testing, production operations, and optional hardware projects.  **Course size:** 50 of 134 planned chapters.
+﻿# Node.js Notes  Beginner-friendly Node.js study notes with original explanations, practical examples, and solved exercises and coding challenges. The path covers Node.js fundamentals, Express, databases, testing, production operations, and optional hardware projects.  **Course size:** 51 of 134 planned chapters.
 - [Chapter 001 - Follow the Node.js Learning Roadmap](./chapters/001-follow-the-nodejs-learning-roadmap.md)
 - [Chapter 002 - Understand Node.js](./chapters/002-understand-nodejs.md)
 - [Chapter 003 - Set Up Node.js](./chapters/003-set-up-nodejs.md)
@@ -49,3 +49,4 @@
 - [Chapter 048 - Create a MySQL Database](./chapters/048-create-a-mysql-database.md)
 - [Chapter 049 - Create a MySQL Table](./chapters/049-create-a-mysql-table.md)
 - [Chapter 050 - Insert Rows into MySQL](./chapters/050-insert-rows-into-mysql.md)
+- [Chapter 051 - Read Rows from MySQL](./chapters/051-read-rows-from-mysql.md)
