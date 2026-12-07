@@ -1,6 +1,6 @@
 # Chapter 138 - Profile and Diagnose Node.js Applications
 
-| Previous: [Chapter 137 - Use Database Transactions and Migrations](./137-use-database-transactions-and-migrations.md) | [Course home](../README.md) | Next: See the course home for the next production chapter |
+| Previous: [Chapter 137 - Use Database Transactions and Migrations](./137-use-database-transactions-and-migrations.md) | [Course home](../README.md) | Next: [Chapter 139 - Limit Node.js Process Permissions](./139-limit-nodejs-process-permissions.md) |
 
 **Section:** Performance and diagnostics  
 **Prerequisites:** Node.js processes, memory basics, asynchronous work, and application logging  
@@ -171,4 +171,4 @@ Add a deliberate way for an operator to write a diagnostic report and log lightw
 - Diagnostic reports and snapshots can contain sensitive data and need strict access and retention controls.
 - Record fatal failures, then restart safely instead of trusting a compromised process state.
 
-| Previous: [Chapter 137 - Use Database Transactions and Migrations](./137-use-database-transactions-and-migrations.md) | [Course home](../README.md) | Next: See the course home for the next production chapter |
+| Previous: [Chapter 137 - Use Database Transactions and Migrations](./137-use-database-transactions-and-migrations.md) | [Course home](../README.md) | Next: [Chapter 139 - Limit Node.js Process Permissions](./139-limit-nodejs-process-permissions.md) |
