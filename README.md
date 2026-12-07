@@ -1,4 +1,4 @@
-﻿# Node.js Notes  Beginner-friendly Node.js study notes with original explanations, practical examples, and solved exercises and coding challenges. The path covers Node.js fundamentals, Express, databases, testing, production operations, and optional hardware projects.  **Course size:** 62 of 134 planned chapters.
+﻿# Node.js Notes  Beginner-friendly Node.js study notes with original explanations, practical examples, and solved exercises and coding challenges. The path covers Node.js fundamentals, Express, databases, testing, production operations, and optional hardware projects.  **Course size:** 63 of 134 planned chapters.
 - [Chapter 001 - Follow the Node.js Learning Roadmap](./chapters/001-follow-the-nodejs-learning-roadmap.md)
 - [Chapter 002 - Understand Node.js](./chapters/002-understand-nodejs.md)
 - [Chapter 003 - Set Up Node.js](./chapters/003-set-up-nodejs.md)
@@ -61,3 +61,4 @@
 - [Chapter 060 - Create a MongoDB Database](./chapters/060-create-a-mongodb-database.md)
 - [Chapter 061 - Create a MongoDB Collection](./chapters/061-create-a-mongodb-collection.md)
 - [Chapter 062 - Insert MongoDB Documents](./chapters/062-insert-mongodb-documents.md)
+- [Chapter 063 - Find MongoDB Documents](./chapters/063-find-mongodb-documents.md)
