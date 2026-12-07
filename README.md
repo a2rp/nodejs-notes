@@ -2,7 +2,7 @@
 
 Beginner-friendly Node.js study notes with original explanations, practical examples, and solved exercises and coding challenges. The path covers Node.js fundamentals, Express, databases, testing, production operations, and optional hardware projects.
 
-**Course size:** 8 of 134 planned chapters.
+**Course size:** 9 of 134 planned chapters.
 
 ## How to study
 
@@ -20,3 +20,4 @@ Beginner-friendly Node.js study notes with original explanations, practical exam
 - [Chapter 006 - Use the Command Line](./chapters/006-use-the-command-line.md)
 - [Chapter 007 - Understand V8](./chapters/007-understand-v8.md)
 - [Chapter 008 - Understand Node.js Architecture](./chapters/008-understand-node-architecture.md)
+- [Chapter 009 - Follow the Event Loop](./chapters/009-follow-the-event-loop.md)
