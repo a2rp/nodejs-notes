@@ -1,4 +1,4 @@
-﻿# Node.js Notes  Beginner-friendly Node.js study notes with original explanations, practical examples, and solved exercises and coding challenges. The path covers Node.js fundamentals, Express, databases, testing, production operations, and optional hardware projects.  **Course size:** 68 of 134 planned chapters.
+﻿# Node.js Notes  Beginner-friendly Node.js study notes with original explanations, practical examples, and solved exercises and coding challenges. The path covers Node.js fundamentals, Express, databases, testing, production operations, and optional hardware projects.  **Course size:** 69 of 134 planned chapters.
 - [Chapter 001 - Follow the Node.js Learning Roadmap](./chapters/001-follow-the-nodejs-learning-roadmap.md)
 - [Chapter 002 - Understand Node.js](./chapters/002-understand-nodejs.md)
 - [Chapter 003 - Set Up Node.js](./chapters/003-set-up-nodejs.md)
@@ -67,3 +67,4 @@
 - [Chapter 066 - Delete MongoDB Documents](./chapters/066-delete-mongodb-documents.md)
 - [Chapter 067 - Remove a MongoDB Collection](./chapters/067-remove-a-mongodb-collection.md)
 - [Chapter 068 - Update MongoDB Documents](./chapters/068-update-mongodb-documents.md)
+- [Chapter 069 - Limit MongoDB Results](./chapters/069-limit-mongodb-results.md)
