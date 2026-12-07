@@ -1,4 +1,4 @@
-# Chapter 067 - Remove a MongoDB Collection
+﻿# Chapter 067 - Remove a MongoDB Collection
 
 | Previous: [Chapter 066 - Delete MongoDB Documents](./066-delete-mongodb-documents.md) | [Course home](../README.md) | Next: [Chapter 068 - Update MongoDB Documents](./068-update-mongodb-documents.md) |
 
@@ -64,3 +64,4 @@ Plan a safe removal of an obsolete collection.
 - Choose embedding, references, or lookup based on access patterns.
 
 | Previous: [Chapter 066 - Delete MongoDB Documents](./066-delete-mongodb-documents.md) | [Course home](../README.md) | Next: [Chapter 068 - Update MongoDB Documents](./068-update-mongodb-documents.md) |
+

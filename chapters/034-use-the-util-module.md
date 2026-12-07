@@ -1,4 +1,4 @@
-# Chapter 034 - Use the util Module
+﻿# Chapter 034 - Use the util Module
 
 | Previous: [Chapter 033 - Check Program Assumptions](./033-check-program-assumptions.md) | [Course home](../README.md) | Next: [Chapter 035 - Build Command Line Prompts](./035-build-command-line-prompts.md) |
 
@@ -69,3 +69,4 @@ Create a diagnostic helper that prints an object while redacting a password fiel
 - Keep examples testable and readable.
 
 | Previous: [Chapter 033 - Check Program Assumptions](./033-check-program-assumptions.md) | [Course home](../README.md) | Next: [Chapter 035 - Build Command Line Prompts](./035-build-command-line-prompts.md) |
+

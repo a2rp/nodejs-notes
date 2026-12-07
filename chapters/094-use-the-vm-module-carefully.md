@@ -1,4 +1,4 @@
-# Chapter 094 - Use the VM Module Carefully
+﻿# Chapter 094 - Use the VM Module Carefully
 
 | Previous: [Chapter 093 - Measure Runtime Performance](./093-measure-runtime-performance.md) | [Course home](../README.md) | Next: [Chapter 095 - Configure TLS Connections](./095-configure-tls-connections.md) |
 
@@ -67,3 +67,4 @@ Choose an architecture for running untrusted code snippets.
 - Measure realistic behavior before adopting complexity.
 
 | Previous: [Chapter 093 - Measure Runtime Performance](./093-measure-runtime-performance.md) | [Course home](../README.md) | Next: [Chapter 095 - Configure TLS Connections](./095-configure-tls-connections.md) |
+

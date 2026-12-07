@@ -1,4 +1,4 @@
-# Chapter 011 - Use Promises
+﻿# Chapter 011 - Use Promises
 
 | Previous: [Chapter 010 - ](./010-run-asynchronous-work.md) | [Course home](../README.md) | Next: [Chapter 012 - Use Async and Await](./012-use-async-and-await.md) |
 
@@ -103,3 +103,4 @@ Promise.all([loadProfile(), loadPreferences()])
 - Choose Promise.all or Promise.allSettled based on failure semantics.
 
 | Previous: [Chapter 010 - ](./010-run-asynchronous-work.md) | [Course home](../README.md) | Next: [Chapter 012 - Use Async and Await](./012-use-async-and-await.md) |
+

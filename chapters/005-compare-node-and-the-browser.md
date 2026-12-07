@@ -1,4 +1,4 @@
-# Chapter 005 - Compare Node.js and the Browser
+﻿# Chapter 005 - Compare Node.js and the Browser
 
 | Previous: [Chapter 004](./004-understand-javascript-requirements.md) | [Course home](../README.md) | Next: [Chapter 006 - Use the Command Line](./006-use-the-command-line.md) |
 
@@ -83,3 +83,4 @@ console.log({
 - Keep shared logic free from unnecessary environment assumptions.
 
 | Previous: [Chapter 004](./004-understand-javascript-requirements.md) | [Course home](../README.md) | Next: [Chapter 006 - Use the Command Line](./006-use-the-command-line.md) |
+

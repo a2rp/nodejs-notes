@@ -1,4 +1,4 @@
-# Chapter 066 - Delete MongoDB Documents
+﻿# Chapter 066 - Delete MongoDB Documents
 
 | Previous: [Chapter 065 - Sort MongoDB Documents](./065-sort-mongodb-documents.md) | [Course home](../README.md) | Next: [Chapter 067 - Remove a MongoDB Collection](./067-remove-a-mongodb-collection.md) |
 
@@ -66,3 +66,4 @@ Delete all completed tasks older than a chosen date for one owner.
 - Authorize every write and test empty and boundary cases.
 
 | Previous: [Chapter 065 - Sort MongoDB Documents](./065-sort-mongodb-documents.md) | [Course home](../README.md) | Next: [Chapter 067 - Remove a MongoDB Collection](./067-remove-a-mongodb-collection.md) |
+

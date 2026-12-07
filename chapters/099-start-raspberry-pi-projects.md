@@ -1,6 +1,6 @@
-# Chapter 099 - Start Raspberry Pi Projects
+﻿# Chapter 099 - Start Raspberry Pi Projects
 
-| Previous: [Chapter 098 - Build a Complete Node.js Service](./098-build-a-complete-node.js-service.md) | [Course home](../README.md) | Next: [Chapter 100 - Understand GPIO Pins](./100-understand-gpio-pins.md) |
+| Previous: [Chapter 098 - Build a Complete Node.js Service](./098-build-a-complete-nodejs-service.md) | [Course home](../README.md) | Next: [Chapter 100 - Understand GPIO Pins](./100-understand-gpio-pins.md) |
 
 **Section:** Hardware projects  
 **Prerequisites:** Basic Node.js, GPIO concepts, and safe wiring  
@@ -67,4 +67,5 @@ Plan a first Pi project that prints a sensor reading.
 - Use safe electrical values and non-blocking timing.
 - Reset outputs and close resources reliably.
 
-| Previous: [Chapter 098 - Build a Complete Node.js Service](./098-build-a-complete-node.js-service.md) | [Course home](../README.md) | Next: [Chapter 100 - Understand GPIO Pins](./100-understand-gpio-pins.md) |
+| Previous: [Chapter 098 - Build a Complete Node.js Service](./098-build-a-complete-nodejs-service.md) | [Course home](../README.md) | Next: [Chapter 100 - Understand GPIO Pins](./100-understand-gpio-pins.md) |
+

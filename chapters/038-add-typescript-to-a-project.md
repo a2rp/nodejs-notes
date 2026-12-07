@@ -1,6 +1,6 @@
-# Chapter 038 - Add TypeScript to a Project
+﻿# Chapter 038 - Add TypeScript to a Project
 
-| Previous: [Chapter 037 - Manage Node.js Processes](./037-manage-node.js-processes.md) | [Course home](../README.md) | Next: [Chapter 039 - Strengthen Types with TypeScript](./039-strengthen-types-with-typescript.md) |
+| Previous: [Chapter 037 - Manage Node.js Processes](./037-manage-node-processes.md) | [Course home](../README.md) | Next: [Chapter 039 - Strengthen Types with TypeScript](./039-strengthen-types-with-typescript.md) |
 
 **Section:** Runtime and tooling  
 **Prerequisites:** Node.js basics and JavaScript functions  
@@ -72,4 +72,5 @@ Create a typed function that accepts an array of numbers and returns the largest
 - Validate values at runtime boundaries.
 - Use automated checks as feedback, not as a substitute for understanding.
 
-| Previous: [Chapter 037 - Manage Node.js Processes](./037-manage-node.js-processes.md) | [Course home](../README.md) | Next: [Chapter 039 - Strengthen Types with TypeScript](./039-strengthen-types-with-typescript.md) |
+| Previous: [Chapter 037 - Manage Node.js Processes](./037-manage-node-processes.md) | [Course home](../README.md) | Next: [Chapter 039 - Strengthen Types with TypeScript](./039-strengthen-types-with-typescript.md) |
+

@@ -1,4 +1,4 @@
-# Chapter 022 - Secure Traffic with HTTPS
+﻿# Chapter 022 - Secure Traffic with HTTPS
 
 | Previous: [Chapter 021 - Build an HTTP Server](./021-build-an-http-server.md) | [Course home](../README.md) | Next: [Chapter 023 - Work with Files](./023-work-with-files.md) |
 
@@ -72,3 +72,4 @@ Write a deployment checklist for an HTTPS endpoint.
 - Test normal, missing, and invalid cases.
 
 | Previous: [Chapter 021 - Build an HTTP Server](./021-build-an-http-server.md) | [Course home](../README.md) | Next: [Chapter 023 - Work with Files](./023-work-with-files.md) |
+

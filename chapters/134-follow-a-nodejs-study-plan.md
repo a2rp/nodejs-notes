@@ -1,6 +1,6 @@
-# Chapter 134 - Follow a Node.js Study Plan
+﻿# Chapter 134 - Follow a Node.js Study Plan
 
-| Previous: [Chapter 133 - Follow the Node.js Syllabus](./133-follow-the-node.js-syllabus.md) | [Course home](../README.md) | Next: Course complete |
+| Previous: [Chapter 133 - Follow the Node.js Syllabus](./133-follow-the-nodejs-syllabus.md) | [Course home](../README.md) | Next: Course complete |
 
 **Section:** Course roadmap  
 **Prerequisites:** Core Node.js and the related chapters in this course  
@@ -69,4 +69,5 @@ Plan a four-week schedule for a beginner who can study five hours per week.
 - Include boundary and failure cases.
 - Revisit mistakes until you can solve a variation independently.
 
-| Previous: [Chapter 133 - Follow the Node.js Syllabus](./133-follow-the-node.js-syllabus.md) | [Course home](../README.md) | Next: Course complete |
+| Previous: [Chapter 133 - Follow the Node.js Syllabus](./133-follow-the-nodejs-syllabus.md) | [Course home](../README.md) | Next: Course complete |
+

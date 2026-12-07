@@ -1,4 +1,4 @@
-# Chapter 125 - Build HTTP Responses
+﻿# Chapter 125 - Build HTTP Responses
 
 | Previous: [Chapter 124 - Send HTTP Client Requests](./124-send-http-client-requests.md) | [Course home](../README.md) | Next: [Chapter 126 - Read HTTP Messages](./126-read-http-messages.md) |
 
@@ -68,3 +68,4 @@ Build a response helper for JSON success and error payloads.
 - Consume or close streams deliberately.
 
 | Previous: [Chapter 124 - Send HTTP Client Requests](./124-send-http-client-requests.md) | [Course home](../README.md) | Next: [Chapter 126 - Read HTTP Messages](./126-read-http-messages.md) |
+

@@ -1,6 +1,6 @@
-# Chapter 131 - Practice with Solved Exercises
+﻿# Chapter 131 - Practice with Solved Exercises
 
-| Previous: [Chapter 130 - Check Your Knowledge with a Quiz](./130-check-your-knowledge-with-a-quiz.md) | [Course home](../README.md) | Next: [Chapter 132 - Solve Node.js Practice Problems](./132-solve-node.js-practice-problems.md) |
+| Previous: [Chapter 130 - Check Your Knowledge with a Quiz](./130-check-your-knowledge-with-a-quiz.md) | [Course home](../README.md) | Next: [Chapter 132 - Solve Node.js Practice Problems](./132-solve-nodejs-practice-problems.md) |
 
 **Section:** Practice  
 **Prerequisites:** Core Node.js and the related chapters in this course  
@@ -69,4 +69,5 @@ Write a function that groups words by their first lowercase letter.
 - Include boundary and failure cases.
 - Revisit mistakes until you can solve a variation independently.
 
-| Previous: [Chapter 130 - Check Your Knowledge with a Quiz](./130-check-your-knowledge-with-a-quiz.md) | [Course home](../README.md) | Next: [Chapter 132 - Solve Node.js Practice Problems](./132-solve-node.js-practice-problems.md) |
+| Previous: [Chapter 130 - Check Your Knowledge with a Quiz](./130-check-your-knowledge-with-a-quiz.md) | [Course home](../README.md) | Next: [Chapter 132 - Solve Node.js Practice Problems](./132-solve-nodejs-practice-problems.md) |
+

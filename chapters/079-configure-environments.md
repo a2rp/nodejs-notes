@@ -1,4 +1,4 @@
-# Chapter 079 - Configure Environments
+﻿# Chapter 079 - Configure Environments
 
 | Previous: [Chapter 078 - Test Browser Flows with Playwright](./078-test-browser-flows-with-playwright.md) | [Course home](../README.md) | Next: [Chapter 080 - Separate Development and Production](./080-separate-development-and-production.md) |
 
@@ -72,3 +72,4 @@ Create a config loader that validates port and required service URL.
 - Automate checks while keeping deployment controlled.
 
 | Previous: [Chapter 078 - Test Browser Flows with Playwright](./078-test-browser-flows-with-playwright.md) | [Course home](../README.md) | Next: [Chapter 080 - Separate Development and Production](./080-separate-development-and-production.md) |
+

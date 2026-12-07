@@ -1,4 +1,4 @@
-# Chapter 068 - Update MongoDB Documents
+﻿# Chapter 068 - Update MongoDB Documents
 
 | Previous: [Chapter 067 - Remove a MongoDB Collection](./067-remove-a-mongodb-collection.md) | [Course home](../README.md) | Next: [Chapter 069 - Limit MongoDB Results](./069-limit-mongodb-results.md) |
 
@@ -66,3 +66,4 @@ Update a task's done value only when it belongs to the current user.
 - Choose embedding, references, or lookup based on access patterns.
 
 | Previous: [Chapter 067 - Remove a MongoDB Collection](./067-remove-a-mongodb-collection.md) | [Course home](../README.md) | Next: [Chapter 069 - Limit MongoDB Results](./069-limit-mongodb-results.md) |
+

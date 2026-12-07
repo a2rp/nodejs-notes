@@ -1,4 +1,4 @@
-# Chapter 003 - Set Up Node.js
+﻿# Chapter 003 - Set Up Node.js
 
 | Previous: [Chapter 002](./002-understand-nodejs.md) | [Course home](../README.md) | Next: [Chapter 004 - Understand JavaScript Requirements](./004-understand-javascript-requirements.md) |
 
@@ -91,3 +91,4 @@ console.log("Folder:", process.cwd());
 - Record the runtime version used by a project.
 
 | Previous: [Chapter 002](./002-understand-nodejs.md) | [Course home](../README.md) | Next: [Chapter 004 - Understand JavaScript Requirements](./004-understand-javascript-requirements.md) |
+

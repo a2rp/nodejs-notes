@@ -1,4 +1,4 @@
-# Chapter 078 - Test Browser Flows with Playwright
+﻿# Chapter 078 - Test Browser Flows with Playwright
 
 | Previous: [Chapter 077 - Use the Built-In Test Runner](./077-use-the-built-in-test-runner.md) | [Course home](../README.md) | Next: [Chapter 079 - Configure Environments](./079-configure-environments.md) |
 
@@ -67,3 +67,4 @@ Test a form that creates a task and displays it in a list.
 - Make cleanup and test isolation part of the design.
 
 | Previous: [Chapter 077 - Use the Built-In Test Runner](./077-use-the-built-in-test-runner.md) | [Course home](../README.md) | Next: [Chapter 079 - Configure Environments](./079-configure-environments.md) |
+

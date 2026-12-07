@@ -1,10 +1,10 @@
-# Chapter 017 - Understand package.json
+﻿# Chapter 017 - Understand package.json
 
 | Previous: [Chapter 016 - Work with npm](./016-work-with-npm.md) | [Course home](../README.md) | Next: [Chapter 018 - Create Useful npm Scripts](./018-create-useful-npm-scripts.md) |
 
 **Section:** Project setup  
 **Prerequisites:** Node.js basics and terminal use  
-**Core idea:** package.json describes a project’s identity, module mode, scripts, and dependency ranges.
+**Core idea:** package.json describes a projectâ€™s identity, module mode, scripts, and dependency ranges.
 
 ## Why this matters
 
@@ -36,7 +36,7 @@ For a team project, keep configuration in one predictable place, document comman
 
 ## Solved questions
 
-1. **What is the main purpose of this topic?** package.json describes a project’s identity, module mode, scripts, and dependency ranges.
+1. **What is the main purpose of this topic?** package.json describes a projectâ€™s identity, module mode, scripts, and dependency ranges.
 2. **What should be checked before changing it?** Confirm the project behavior, run its existing checks, and review the resulting files.
 3. **What is a safe workflow?** Make one focused change, validate it locally, and keep generated or secret data out of version control.
 
@@ -73,3 +73,4 @@ Create a package manifest for a command-line greeting tool with a useful name, v
 - Prefer a small, reviewed dependency and release surface.
 
 | Previous: [Chapter 016 - Work with npm](./016-work-with-npm.md) | [Course home](../README.md) | Next: [Chapter 018 - Create Useful npm Scripts](./018-create-useful-npm-scripts.md) |
+

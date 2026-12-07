@@ -1,4 +1,4 @@
-# Chapter 056 - Update MySQL Rows
+﻿# Chapter 056 - Update MySQL Rows
 
 | Previous: [Chapter 055 - Remove a MySQL Table Safely](./055-remove-a-mysql-table-safely.md) | [Course home](../README.md) | Next: [Chapter 057 - Limit MySQL Results](./057-limit-mysql-results.md) |
 
@@ -66,3 +66,4 @@ Write an update function that changes a task title only for its owner.
 - Treat schema destruction as a reviewed migration.
 
 | Previous: [Chapter 055 - Remove a MySQL Table Safely](./055-remove-a-mysql-table-safely.md) | [Course home](../README.md) | Next: [Chapter 057 - Limit MySQL Results](./057-limit-mysql-results.md) |
+

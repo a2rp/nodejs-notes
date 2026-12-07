@@ -1,6 +1,6 @@
-# Chapter 076 - Select Testing Approaches
+﻿# Chapter 076 - Select Testing Approaches
 
-| Previous: [Chapter 075 - Test Node.js Code](./075-test-node.js-code.md) | [Course home](../README.md) | Next: [Chapter 077 - Use the Built-In Test Runner](./077-use-the-built-in-test-runner.md) |
+| Previous: [Chapter 075 - Test Node.js Code](./075-test-nodejs-code.md) | [Course home](../README.md) | Next: [Chapter 077 - Use the Built-In Test Runner](./077-use-the-built-in-test-runner.md) |
 
 **Section:** Quality and testing  
 **Prerequisites:** JavaScript functions and basic assertions  
@@ -67,4 +67,5 @@ Plan tests for creating and retrieving a task through an API.
 - Assert behavior with clear names and deterministic inputs.
 - Make cleanup and test isolation part of the design.
 
-| Previous: [Chapter 075 - Test Node.js Code](./075-test-node.js-code.md) | [Course home](../README.md) | Next: [Chapter 077 - Use the Built-In Test Runner](./077-use-the-built-in-test-runner.md) |
+| Previous: [Chapter 075 - Test Node.js Code](./075-test-nodejs-code.md) | [Course home](../README.md) | Next: [Chapter 077 - Use the Built-In Test Runner](./077-use-the-built-in-test-runner.md) |
+

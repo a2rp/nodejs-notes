@@ -1,4 +1,4 @@
-# Chapter 009 - Follow the Event Loop
+﻿# Chapter 009 - Follow the Event Loop
 
 | Previous: [Chapter 008 - ](./008-understand-node-architecture.md) | [Course home](../README.md) | Next: [Chapter 010 - Run Asynchronous Work](./010-run-asynchronous-work.md) |
 
@@ -88,3 +88,4 @@ Typical output is sync, promise, timer. Keep event-loop examples small and do no
 - Timers and other callbacks run when their phase is reached.
 
 | Previous: [Chapter 008 - ](./008-understand-node-architecture.md) | [Course home](../README.md) | Next: [Chapter 010 - Run Asynchronous Work](./010-run-asynchronous-work.md) |
+

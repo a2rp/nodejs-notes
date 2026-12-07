@@ -1,4 +1,4 @@
-# Chapter 026 - Parse and Build URLs
+﻿# Chapter 026 - Parse and Build URLs
 
 | Previous: [Chapter 025 - Inspect the Operating System](./025-inspect-the-operating-system.md) | [Course home](../README.md) | Next: [Chapter 027 - Work with Events](./027-work-with-events.md) |
 
@@ -67,3 +67,4 @@ Build a URL for a filtered list with status and page query values.
 - Prefer reusable functions and test normal and edge cases.
 
 | Previous: [Chapter 025 - Inspect the Operating System](./025-inspect-the-operating-system.md) | [Course home](../README.md) | Next: [Chapter 027 - Work with Events](./027-work-with-events.md) |
+

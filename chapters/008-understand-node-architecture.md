@@ -1,4 +1,4 @@
-# Chapter 008 - Understand Node.js Architecture
+﻿# Chapter 008 - Understand Node.js Architecture
 
 | Previous: [Chapter 007 - ](./007-understand-v8.md) | [Course home](../README.md) | Next: [Chapter 009 - Follow the Event Loop](./009-follow-the-event-loop.md) |
 
@@ -99,3 +99,4 @@ wait(500).then(() => console.log("Wait complete"));
 - Long CPU tasks still block JavaScript and need a different strategy.
 
 | Previous: [Chapter 007 - ](./007-understand-v8.md) | [Course home](../README.md) | Next: [Chapter 009 - Follow the Event Loop](./009-follow-the-event-loop.md) |
+

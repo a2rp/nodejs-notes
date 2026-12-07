@@ -1,4 +1,4 @@
-# Chapter 049 - Create a MySQL Table
+﻿# Chapter 049 - Create a MySQL Table
 
 | Previous: [Chapter 048 - Create a MySQL Database](./048-create-a-mysql-database.md) | [Course home](../README.md) | Next: [Chapter 050 - Insert Rows into MySQL](./050-insert-rows-into-mysql.md) |
 
@@ -24,7 +24,7 @@ await pool.execute(`
 `);
 ~~~
 
-Use a pool created once for the application. Bind values using the driver’s placeholders, handle database errors centrally, and close the pool during graceful shutdown.
+Use a pool created once for the application. Bind values using the driverâ€™s placeholders, handle database errors centrally, and close the pool during graceful shutdown.
 
 ## A second practical pattern
 
@@ -70,3 +70,4 @@ Design a projects table with id, name, owner, and created timestamp.
 - Bound result size and make ordering explicit.
 
 | Previous: [Chapter 048 - Create a MySQL Database](./048-create-a-mysql-database.md) | [Course home](../README.md) | Next: [Chapter 050 - Insert Rows into MySQL](./050-insert-rows-into-mysql.md) |
+

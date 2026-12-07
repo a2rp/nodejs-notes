@@ -1,4 +1,4 @@
-# Chapter 059 - Connect Node.js to MongoDB
+﻿# Chapter 059 - Connect Node.js to MongoDB
 
 | Previous: [Chapter 058 - Join MySQL Tables](./058-join-mysql-tables.md) | [Course home](../README.md) | Next: [Chapter 060 - Create a MongoDB Database](./060-create-a-mongodb-database.md) |
 
@@ -75,3 +75,4 @@ Write a startup function that connects and returns the tasks collection.
 - Validate data and plan indexes and retry behavior.
 
 | Previous: [Chapter 058 - Join MySQL Tables](./058-join-mysql-tables.md) | [Course home](../README.md) | Next: [Chapter 060 - Create a MongoDB Database](./060-create-a-mongodb-database.md) |
+

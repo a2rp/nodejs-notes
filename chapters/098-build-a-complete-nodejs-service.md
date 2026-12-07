@@ -1,6 +1,6 @@
-# Chapter 098 - Build a Complete Node.js Service
+﻿# Chapter 098 - Build a Complete Node.js Service
 
-| Previous: [Chapter 097 - Compress Data with Zlib](./097-compress-data-with-zlib.md) | [Course home](../README.md) | Next: [Chapter 099 - Start with Raspberry Pi Projects](./099-start-with-raspberry-pi-projects.md) |
+| Previous: [Chapter 097 - Compress Data with Zlib](./097-compress-data-with-zlib.md) | [Course home](../README.md) | Next: [Chapter 099 - Start with Raspberry Pi Projects](./099-start-raspberry-pi-projects.md) |
 
 **Section:** Projects  
 **Prerequisites:** Streams, HTTP, and asynchronous error handling  
@@ -70,4 +70,5 @@ Plan a small task API from local setup through deployment.
 - Use streams and pipeline for large data.
 - Build complete services from testable layers with safe operations.
 
-| Previous: [Chapter 097 - Compress Data with Zlib](./097-compress-data-with-zlib.md) | [Course home](../README.md) | Next: [Chapter 099 - Start with Raspberry Pi Projects](./099-start-with-raspberry-pi-projects.md) |
+| Previous: [Chapter 097 - Compress Data with Zlib](./097-compress-data-with-zlib.md) | [Course home](../README.md) | Next: [Chapter 099 - Start with Raspberry Pi Projects](./099-start-raspberry-pi-projects.md) |
+

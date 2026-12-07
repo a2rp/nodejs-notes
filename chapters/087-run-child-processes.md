@@ -1,6 +1,6 @@
-# Chapter 087 - Run Child Processes
+﻿# Chapter 087 - Run Child Processes
 
-| Previous: [Chapter 086 - Measure Node.js Performance](./086-measure-node.js-performance.md) | [Course home](../README.md) | Next: [Chapter 088 - Scale with Cluster Workers](./088-scale-with-cluster-workers.md) |
+| Previous: [Chapter 086 - Measure Node.js Performance](./086-measure-nodejs-performance.md) | [Course home](../README.md) | Next: [Chapter 088 - Scale with Cluster Workers](./088-scale-with-cluster-workers.md) |
 
 **Section:** Processes and concurrency  
 **Prerequisites:** Processes, asynchronous JavaScript, and performance basics  
@@ -71,4 +71,5 @@ Run a trusted helper program with one validated argument and a timeout.
 - Bound work and plan failures, cancellation, and shutdown.
 - Measure resource use and operational complexity.
 
-| Previous: [Chapter 086 - Measure Node.js Performance](./086-measure-node.js-performance.md) | [Course home](../README.md) | Next: [Chapter 088 - Scale with Cluster Workers](./088-scale-with-cluster-workers.md) |
+| Previous: [Chapter 086 - Measure Node.js Performance](./086-measure-nodejs-performance.md) | [Course home](../README.md) | Next: [Chapter 088 - Scale with Cluster Workers](./088-scale-with-cluster-workers.md) |
+

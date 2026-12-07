@@ -1,4 +1,4 @@
-# Chapter 054 - Delete MySQL Rows
+﻿# Chapter 054 - Delete MySQL Rows
 
 | Previous: [Chapter 053 - Sort MySQL Rows](./053-sort-mysql-rows.md) | [Course home](../README.md) | Next: [Chapter 055 - Remove a MySQL Table Safely](./055-remove-a-mysql-table-safely.md) |
 
@@ -66,3 +66,4 @@ Implement a delete function that reports whether a task existed.
 - Treat schema destruction as a reviewed migration.
 
 | Previous: [Chapter 053 - Sort MySQL Rows](./053-sort-mysql-rows.md) | [Course home](../README.md) | Next: [Chapter 055 - Remove a MySQL Table Safely](./055-remove-a-mysql-table-safely.md) |
+

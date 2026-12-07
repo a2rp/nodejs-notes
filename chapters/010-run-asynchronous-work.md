@@ -1,4 +1,4 @@
-# Chapter 010 - Run Asynchronous Work
+﻿# Chapter 010 - Run Asynchronous Work
 
 | Previous: [Chapter 009 - ](./009-follow-the-event-loop.md) | [Course home](../README.md) | Next: [Chapter 011 - Use Promises](./011-use-promises.md) |
 
@@ -109,3 +109,4 @@ if (!filename) {
 - Choose callback, promise, or stream APIs based on the operation and codebase.
 
 | Previous: [Chapter 009 - ](./009-follow-the-event-loop.md) | [Course home](../README.md) | Next: [Chapter 011 - Use Promises](./011-use-promises.md) |
+

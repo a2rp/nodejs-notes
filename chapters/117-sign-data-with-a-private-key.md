@@ -1,4 +1,4 @@
-# Chapter 117 - Sign Data with a Private Key
+﻿# Chapter 117 - Sign Data with a Private Key
 
 | Previous: [Chapter 116 - Create Message Authentication Codes](./116-create-message-authentication-codes.md) | [Course home](../README.md) | Next: [Chapter 118 - Verify Signed Data](./118-verify-signed-data.md) |
 
@@ -69,3 +69,4 @@ Create a release-signing procedure.
 - Reject invalid or altered data.
 
 | Previous: [Chapter 116 - Create Message Authentication Codes](./116-create-message-authentication-codes.md) | [Course home](../README.md) | Next: [Chapter 118 - Verify Signed Data](./118-verify-signed-data.md) |
+

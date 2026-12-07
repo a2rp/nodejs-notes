@@ -1,6 +1,6 @@
-# Chapter 058 - Join MySQL Tables
+﻿# Chapter 058 - Join MySQL Tables
 
-| Previous: [Chapter 057 - Limit MySQL Results](./057-limit-mysql-results.md) | [Course home](../README.md) | Next: [Chapter 059 - Connect Node.js to MongoDB](./059-connect-node.js-to-mongodb.md) |
+| Previous: [Chapter 057 - Limit MySQL Results](./057-limit-mysql-results.md) | [Course home](../README.md) | Next: [Chapter 059 - Connect Node.js to MongoDB](./059-connect-nodejs-to-mongodb.md) |
 
 **Section:** MySQL CRUD  
 **Prerequisites:** SELECT, filtering, and parameterized queries  
@@ -67,4 +67,5 @@ List each project with its owner name, including projects whose owner is missing
 - Use explicit join relationships and qualified columns.
 - Validate pagination and keep query values parameterized.
 
-| Previous: [Chapter 057 - Limit MySQL Results](./057-limit-mysql-results.md) | [Course home](../README.md) | Next: [Chapter 059 - Connect Node.js to MongoDB](./059-connect-node.js-to-mongodb.md) |
+| Previous: [Chapter 057 - Limit MySQL Results](./057-limit-mysql-results.md) | [Course home](../README.md) | Next: [Chapter 059 - Connect Node.js to MongoDB](./059-connect-nodejs-to-mongodb.md) |
+

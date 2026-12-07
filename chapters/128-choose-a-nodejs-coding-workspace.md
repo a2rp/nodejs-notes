@@ -1,6 +1,6 @@
-# Chapter 128 - Choose a Node.js Coding Workspace
+﻿# Chapter 128 - Choose a Node.js Coding Workspace
 
-| Previous: [Chapter 127 - Build Command Line Interfaces](./127-build-command-line-interfaces.md) | [Course home](../README.md) | Next: [Chapter 129 - Create a Node.js Server](./129-create-a-node.js-server.md) |
+| Previous: [Chapter 127 - Build Command Line Interfaces](./127-build-command-line-interfaces.md) | [Course home](../README.md) | Next: [Chapter 129 - Create a Node.js Server](./129-create-a-nodejs-server.md) |
 
 **Section:** Tools and resources  
 **Prerequisites:** Node.js basics, terminal use, and JavaScript functions  
@@ -67,4 +67,5 @@ Create a reproducible starter workspace for a small script.
 - Run and inspect examples, not just read them.
 - Explain and test every answer.
 
-| Previous: [Chapter 127 - Build Command Line Interfaces](./127-build-command-line-interfaces.md) | [Course home](../README.md) | Next: [Chapter 129 - Create a Node.js Server](./129-create-a-node.js-server.md) |
+| Previous: [Chapter 127 - Build Command Line Interfaces](./127-build-command-line-interfaces.md) | [Course home](../README.md) | Next: [Chapter 129 - Create a Node.js Server](./129-create-a-nodejs-server.md) |
+

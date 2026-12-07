@@ -1,6 +1,6 @@
-# Chapter 108 - Navigate the Built-In Module Reference
+﻿# Chapter 108 - Navigate the Built-In Module Reference
 
-| Previous: [Chapter 107 - Review with a Node.js Exam](./107-review-with-a-node.js-exam.md) | [Course home](../README.md) | Next: [Chapter 109 - Use EventEmitter Correctly](./109-use-eventemitter-correctly.md) |
+| Previous: [Chapter 107 - Review with a Node.js Exam](./107-review-with-a-nodejs-exam.md) | [Course home](../README.md) | Next: [Chapter 109 - Use EventEmitter Correctly](./109-use-eventemitter-correctly.md) |
 
 **Section:** Reference guide  
 **Prerequisites:** Node.js fundamentals and asynchronous programming  
@@ -71,4 +71,5 @@ Choose built-ins for reading JSON, building paths, and writing tests.
 - Build a small example before adopting a pattern.
 - Include solved practice and failure cases in your review.
 
-| Previous: [Chapter 107 - Review with a Node.js Exam](./107-review-with-a-node.js-exam.md) | [Course home](../README.md) | Next: [Chapter 109 - Use EventEmitter Correctly](./109-use-eventemitter-correctly.md) |
+| Previous: [Chapter 107 - Review with a Node.js Exam](./107-review-with-a-nodejs-exam.md) | [Course home](../README.md) | Next: [Chapter 109 - Use EventEmitter Correctly](./109-use-eventemitter-correctly.md) |
+

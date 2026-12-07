@@ -1,4 +1,4 @@
-# Chapter 020 - Publish a Reusable Package
+﻿# Chapter 020 - Publish a Reusable Package
 
 | Previous: [Chapter 019 - Manage Project Dependencies](./019-manage-project-dependencies.md) | [Course home](../README.md) | Next: [Chapter 021 - Build an HTTP Server](./021-build-an-http-server.md) |
 
@@ -67,3 +67,4 @@ Prepare a package checklist and inspect exactly which files would be included be
 - Prefer a small, reviewed dependency and release surface.
 
 | Previous: [Chapter 019 - Manage Project Dependencies](./019-manage-project-dependencies.md) | [Course home](../README.md) | Next: [Chapter 021 - Build an HTTP Server](./021-build-an-http-server.md) |
+

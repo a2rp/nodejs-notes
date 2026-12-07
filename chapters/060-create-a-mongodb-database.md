@@ -1,6 +1,6 @@
-# Chapter 060 - Create a MongoDB Database
+﻿# Chapter 060 - Create a MongoDB Database
 
-| Previous: [Chapter 059 - Connect Node.js to MongoDB](./059-connect-node.js-to-mongodb.md) | [Course home](../README.md) | Next: [Chapter 061 - Create a MongoDB Collection](./061-create-a-mongodb-collection.md) |
+| Previous: [Chapter 059 - Connect Node.js to MongoDB](./059-connect-nodejs-to-mongodb.md) | [Course home](../README.md) | Next: [Chapter 061 - Create a MongoDB Collection](./061-create-a-mongodb-collection.md) |
 
 **Section:** MongoDB CRUD  
 **Prerequisites:** JavaScript promises and a MongoDB client connection  
@@ -63,4 +63,5 @@ Write a setup function that ensures an email uniqueness index.
 - Keep document structure intentional.
 - Validate data and plan indexes and retry behavior.
 
-| Previous: [Chapter 059 - Connect Node.js to MongoDB](./059-connect-node.js-to-mongodb.md) | [Course home](../README.md) | Next: [Chapter 061 - Create a MongoDB Collection](./061-create-a-mongodb-collection.md) |
+| Previous: [Chapter 059 - Connect Node.js to MongoDB](./059-connect-nodejs-to-mongodb.md) | [Course home](../README.md) | Next: [Chapter 061 - Create a MongoDB Collection](./061-create-a-mongodb-collection.md) |
+

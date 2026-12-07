@@ -1,6 +1,6 @@
-# Chapter 084 - Add Structured Logging
+﻿# Chapter 084 - Add Structured Logging
 
-| Previous: [Chapter 083 - Deploy a Modern Node.js App](./083-deploy-a-modern-node.js-app.md) | [Course home](../README.md) | Next: [Chapter 085 - Observe Application Health](./085-observe-application-health.md) |
+| Previous: [Chapter 083 - Deploy a Modern Node.js App](./083-deploy-a-modern-nodejs-app.md) | [Course home](../README.md) | Next: [Chapter 085 - Observe Application Health](./085-observe-application-health.md) |
 
 **Section:** Deployment and operations  
 **Prerequisites:** Node.js server, environment configuration, and basic HTTP  
@@ -71,4 +71,5 @@ Add an error logger that records an error name and message but never a token.
 - Use logs, metrics, and traces with privacy in mind.
 - Measure real bottlenecks before changing code.
 
-| Previous: [Chapter 083 - Deploy a Modern Node.js App](./083-deploy-a-modern-node.js-app.md) | [Course home](../README.md) | Next: [Chapter 085 - Observe Application Health](./085-observe-application-health.md) |
+| Previous: [Chapter 083 - Deploy a Modern Node.js App](./083-deploy-a-modern-nodejs-app.md) | [Course home](../README.md) | Next: [Chapter 085 - Observe Application Health](./085-observe-application-health.md) |
+

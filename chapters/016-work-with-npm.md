@@ -1,4 +1,4 @@
-# Chapter 016 - Work with npm
+﻿# Chapter 016 - Work with npm
 
 | Previous: [Chapter 015 - Use ECMAScript Modules](./015-use-ecmascript-modules.md) | [Course home](../README.md) | Next: [Chapter 017 - Understand package.json](./017-understand-package-json.md) |
 
@@ -71,3 +71,4 @@ Run npm start or npm test. Scripts establish repeatable project commands.
 - Review dependencies before adding or upgrading them.
 
 | Previous: [Chapter 015 - Use ECMAScript Modules](./015-use-ecmascript-modules.md) | [Course home](../README.md) | Next: [Chapter 017 - Understand package.json](./017-understand-package-json.md) |
+

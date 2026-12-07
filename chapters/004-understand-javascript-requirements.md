@@ -1,4 +1,4 @@
-# Chapter 004 - Understand JavaScript Requirements
+﻿# Chapter 004 - Understand JavaScript Requirements
 
 | Previous: [Chapter 003](./003-set-up-nodejs.md) | [Course home](../README.md) | Next: [Chapter 005 - Compare Node.js and the Browser](./005-compare-node-and-the-browser.md) |
 
@@ -102,3 +102,4 @@ console.log(summary);
 - Know which features come from the language and which come from Node.
 
 | Previous: [Chapter 003](./003-set-up-nodejs.md) | [Course home](../README.md) | Next: [Chapter 005 - Compare Node.js and the Browser](./005-compare-node-and-the-browser.md) |
+

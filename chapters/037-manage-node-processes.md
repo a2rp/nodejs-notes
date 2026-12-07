@@ -1,4 +1,4 @@
-# Chapter 037 - Manage Node.js Processes
+﻿# Chapter 037 - Manage Node.js Processes
 
 | Previous: [Chapter 036 - Use Modern JavaScript Features](./036-use-modern-javascript-features.md) | [Course home](../README.md) | Next: [Chapter 038 - Add TypeScript to a Project](./038-add-typescript-to-a-project.md) |
 
@@ -72,3 +72,4 @@ Create a script that accepts a filename argument and reports a useful usage mess
 - Use automated checks as feedback, not as a substitute for understanding.
 
 | Previous: [Chapter 036 - Use Modern JavaScript Features](./036-use-modern-javascript-features.md) | [Course home](../README.md) | Next: [Chapter 038 - Add TypeScript to a Project](./038-add-typescript-to-a-project.md) |
+

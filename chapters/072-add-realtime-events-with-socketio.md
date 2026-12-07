@@ -1,4 +1,4 @@
-# Chapter 072 - Add Realtime Events with Socket.IO
+﻿# Chapter 072 - Add Realtime Events with Socket.IO
 
 | Previous: [Chapter 071 - Build a GraphQL API](./071-build-a-graphql-api.md) | [Course home](../README.md) | Next: [Chapter 073 - Use WebSockets Directly](./073-use-websockets-directly.md) |
 
@@ -69,3 +69,4 @@ Implement a validated task:rename event with acknowledgement.
 - Reproduce, observe, fix, and verify.
 
 | Previous: [Chapter 071 - Build a GraphQL API](./071-build-a-graphql-api.md) | [Course home](../README.md) | Next: [Chapter 073 - Use WebSockets Directly](./073-use-websockets-directly.md) |
+

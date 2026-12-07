@@ -1,4 +1,4 @@
-# Chapter 114 - Use Elliptic-Curve Diffie-Hellman
+﻿# Chapter 114 - Use Elliptic-Curve Diffie-Hellman
 
 | Previous: [Chapter 113 - Exchange Keys with Diffie-Hellman](./113-exchange-keys-with-diffie-hellman.md) | [Course home](../README.md) | Next: [Chapter 115 - Create Cryptographic Hashes](./115-create-cryptographic-hashes.md) |
 
@@ -75,3 +75,4 @@ Design a versioned ECDH handshake record.
 - Prefer established protocols and deliberate key management.
 
 | Previous: [Chapter 113 - Exchange Keys with Diffie-Hellman](./113-exchange-keys-with-diffie-hellman.md) | [Course home](../README.md) | Next: [Chapter 115 - Create Cryptographic Hashes](./115-create-cryptographic-hashes.md) |
+

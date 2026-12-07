@@ -1,6 +1,6 @@
-# Chapter 132 - Solve Node.js Practice Problems
+﻿# Chapter 132 - Solve Node.js Practice Problems
 
-| Previous: [Chapter 131 - Practice with Solved Exercises](./131-practice-with-solved-exercises.md) | [Course home](../README.md) | Next: [Chapter 133 - Follow the Node.js Syllabus](./133-follow-the-node.js-syllabus.md) |
+| Previous: [Chapter 131 - Practice with Solved Exercises](./131-practice-with-solved-exercises.md) | [Course home](../README.md) | Next: [Chapter 133 - Follow the Node.js Syllabus](./133-follow-the-nodejs-syllabus.md) |
 
 **Section:** Practice  
 **Prerequisites:** Core Node.js and the related chapters in this course  
@@ -71,4 +71,5 @@ Build a command-line JSON report tool with validation and a test.
 - Include boundary and failure cases.
 - Revisit mistakes until you can solve a variation independently.
 
-| Previous: [Chapter 131 - Practice with Solved Exercises](./131-practice-with-solved-exercises.md) | [Course home](../README.md) | Next: [Chapter 133 - Follow the Node.js Syllabus](./133-follow-the-node.js-syllabus.md) |
+| Previous: [Chapter 131 - Practice with Solved Exercises](./131-practice-with-solved-exercises.md) | [Course home](../README.md) | Next: [Chapter 133 - Follow the Node.js Syllabus](./133-follow-the-nodejs-syllabus.md) |
+

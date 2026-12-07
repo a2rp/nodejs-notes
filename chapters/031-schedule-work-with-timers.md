@@ -1,4 +1,4 @@
-# Chapter 031 - Schedule Work with Timers
+﻿# Chapter 031 - Schedule Work with Timers
 
 | Previous: [Chapter 030 - Protect Data with Crypto](./030-protect-data-with-crypto.md) | [Course home](../README.md) | Next: [Chapter 032 - Resolve Network Names with DNS](./032-resolve-network-names-with-dns.md) |
 
@@ -69,3 +69,4 @@ Implement a cancellable pause that resolves after a duration or can be cancelled
 - Test successful, invalid, and unavailable cases.
 
 | Previous: [Chapter 030 - Protect Data with Crypto](./030-protect-data-with-crypto.md) | [Course home](../README.md) | Next: [Chapter 032 - Resolve Network Names with DNS](./032-resolve-network-names-with-dns.md) |
+

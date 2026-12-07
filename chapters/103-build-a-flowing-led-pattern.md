@@ -1,4 +1,4 @@
-# Chapter 103 - Build a Flowing LED Pattern
+﻿# Chapter 103 - Build a Flowing LED Pattern
 
 | Previous: [Chapter 102 - Read a Button and Control an LED](./102-read-a-button-and-control-an-led.md) | [Course home](../README.md) | Next: [Chapter 104 - Connect a Pi Web Server to WebSockets](./104-connect-a-pi-web-server-to-websockets.md) |
 
@@ -81,3 +81,4 @@ Create a forward-and-backward LED sweep that can be cancelled.
 - Validate remote inputs and make shutdown safe.
 
 | Previous: [Chapter 102 - Read a Button and Control an LED](./102-read-a-button-and-control-an-led.md) | [Course home](../README.md) | Next: [Chapter 104 - Connect a Pi Web Server to WebSockets](./104-connect-a-pi-web-server-to-websockets.md) |
+

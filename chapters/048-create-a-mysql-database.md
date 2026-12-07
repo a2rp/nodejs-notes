@@ -1,6 +1,6 @@
-# Chapter 048 - Create a MySQL Database
+﻿# Chapter 048 - Create a MySQL Database
 
-| Previous: [Chapter 047 - Connect Node.js to MySQL](./047-connect-node.js-to-mysql.md) | [Course home](../README.md) | Next: [Chapter 049 - Create a MySQL Table](./049-create-a-mysql-table.md) |
+| Previous: [Chapter 047 - Connect Node.js to MySQL](./047-connect-nodejs-to-mysql.md) | [Course home](../README.md) | Next: [Chapter 049 - Create a MySQL Table](./049-create-a-mysql-table.md) |
 
 **Section:** Database applications  
 **Prerequisites:** Express routes, HTTP, and asynchronous functions  
@@ -74,4 +74,5 @@ Write a setup script that creates a database only when missing and always closes
 - Parameterize database values and restrict credentials.
 - Keep route behavior testable and errors safe.
 
-| Previous: [Chapter 047 - Connect Node.js to MySQL](./047-connect-node.js-to-mysql.md) | [Course home](../README.md) | Next: [Chapter 049 - Create a MySQL Table](./049-create-a-mysql-table.md) |
+| Previous: [Chapter 047 - Connect Node.js to MySQL](./047-connect-nodejs-to-mysql.md) | [Course home](../README.md) | Next: [Chapter 049 - Create a MySQL Table](./049-create-a-mysql-table.md) |
+

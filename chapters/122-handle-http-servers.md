@@ -1,4 +1,4 @@
-# Chapter 122 - Handle HTTP Servers
+﻿# Chapter 122 - Handle HTTP Servers
 
 | Previous: [Chapter 121 - Write File Streams](./121-write-file-streams.md) | [Course home](../README.md) | Next: [Chapter 123 - Reuse Connections with HTTP Agents](./123-reuse-connections-with-http-agents.md) |
 
@@ -71,3 +71,4 @@ Implement a SIGTERM shutdown path for an HTTP server.
 - Close resources predictably.
 
 | Previous: [Chapter 121 - Write File Streams](./121-write-file-streams.md) | [Course home](../README.md) | Next: [Chapter 123 - Reuse Connections with HTTP Agents](./123-reuse-connections-with-http-agents.md) |
+

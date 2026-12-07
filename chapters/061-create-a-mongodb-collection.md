@@ -1,4 +1,4 @@
-# Chapter 061 - Create a MongoDB Collection
+﻿# Chapter 061 - Create a MongoDB Collection
 
 | Previous: [Chapter 060 - Create a MongoDB Database](./060-create-a-mongodb-database.md) | [Course home](../README.md) | Next: [Chapter 062 - Insert MongoDB Documents](./062-insert-mongodb-documents.md) |
 
@@ -74,3 +74,4 @@ Define a product document shape with required name and non-negative price.
 - Validate data and plan indexes and retry behavior.
 
 | Previous: [Chapter 060 - Create a MongoDB Database](./060-create-a-mongodb-database.md) | [Course home](../README.md) | Next: [Chapter 062 - Insert MongoDB Documents](./062-insert-mongodb-documents.md) |
+

@@ -1,4 +1,4 @@
-# Chapter 030 - Protect Data with Crypto
+﻿# Chapter 030 - Protect Data with Crypto
 
 | Previous: [Chapter 029 - Work with Buffers](./029-work-with-buffers.md) | [Course home](../README.md) | Next: [Chapter 031 - Schedule Work with Timers](./031-schedule-work-with-timers.md) |
 
@@ -68,3 +68,4 @@ Generate a URL-safe random token and store only a hash of it.
 - Test successful, invalid, and unavailable cases.
 
 | Previous: [Chapter 029 - Work with Buffers](./029-work-with-buffers.md) | [Course home](../README.md) | Next: [Chapter 031 - Schedule Work with Timers](./031-schedule-work-with-timers.md) |
+

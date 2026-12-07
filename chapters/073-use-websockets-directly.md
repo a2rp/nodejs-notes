@@ -1,6 +1,6 @@
-# Chapter 073 - Use WebSockets Directly
+﻿# Chapter 073 - Use WebSockets Directly
 
-| Previous: [Chapter 072 - Add Realtime Events with Socket.IO](./072-add-realtime-events-with-socket.io.md) | [Course home](../README.md) | Next: [Chapter 074 - Debug Node.js Applications](./074-debug-node.js-applications.md) |
+| Previous: [Chapter 072 - Add Realtime Events with Socket.IO](./072-add-realtime-events-with-socketio.md) | [Course home](../README.md) | Next: [Chapter 074 - Debug Node.js Applications](./074-debug-nodejs-applications.md) |
 
 **Section:** Realtime communication  
 **Prerequisites:** HTTP APIs, asynchronous JavaScript, and error handling  
@@ -74,4 +74,5 @@ Design a typed chat message protocol.
 - Apply authorization and resource limits.
 - Reproduce, observe, fix, and verify.
 
-| Previous: [Chapter 072 - Add Realtime Events with Socket.IO](./072-add-realtime-events-with-socket.io.md) | [Course home](../README.md) | Next: [Chapter 074 - Debug Node.js Applications](./074-debug-node.js-applications.md) |
+| Previous: [Chapter 072 - Add Realtime Events with Socket.IO](./072-add-realtime-events-with-socketio.md) | [Course home](../README.md) | Next: [Chapter 074 - Debug Node.js Applications](./074-debug-nodejs-applications.md) |
+

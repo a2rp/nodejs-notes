@@ -1,10 +1,10 @@
-# Chapter 024 - Build Safe File Paths
+﻿# Chapter 024 - Build Safe File Paths
 
 | Previous: [Chapter 023 - Work with Files](./023-work-with-files.md) | [Course home](../README.md) | Next: [Chapter 025 - Inspect the Operating System](./025-inspect-the-operating-system.md) |
 
 **Section:** Core modules  
 **Prerequisites:** Node.js basics and JavaScript functions  
-**Core idea:** The path module builds and analyzes paths using the current operating system’s conventions.
+**Core idea:** The path module builds and analyzes paths using the current operating systemâ€™s conventions.
 
 ## How it works
 
@@ -31,7 +31,7 @@ Use the same API around a realistic task: isolate the operation in a named funct
 
 ## Solved questions
 
-1. **What does this API help a Node program do?** The path module builds and analyzes paths using the current operating system’s conventions.
+1. **What does this API help a Node program do?** The path module builds and analyzes paths using the current operating systemâ€™s conventions.
 2. **What should you consider before using it with user-controlled input?** Validate input and restrict it to the intended resource or operation.
 3. **How should failure be handled?** Check expected cases explicitly and report unexpected errors with useful private diagnostic detail.
 
@@ -68,3 +68,4 @@ Write a helper that accepts a simple filename and rejects directory traversal.
 - Test normal, missing, and invalid cases.
 
 | Previous: [Chapter 023 - Work with Files](./023-work-with-files.md) | [Course home](../README.md) | Next: [Chapter 025 - Inspect the Operating System](./025-inspect-the-operating-system.md) |
+

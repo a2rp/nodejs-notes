@@ -1,4 +1,4 @@
-# Chapter 065 - Sort MongoDB Documents
+﻿# Chapter 065 - Sort MongoDB Documents
 
 | Previous: [Chapter 064 - Query MongoDB Documents](./064-query-mongodb-documents.md) | [Course home](../README.md) | Next: [Chapter 066 - Delete MongoDB Documents](./066-delete-mongodb-documents.md) |
 
@@ -65,3 +65,4 @@ Allow sorting by a client-selected field from an approved list.
 - Authorize every write and test empty and boundary cases.
 
 | Previous: [Chapter 064 - Query MongoDB Documents](./064-query-mongodb-documents.md) | [Course home](../README.md) | Next: [Chapter 066 - Delete MongoDB Documents](./066-delete-mongodb-documents.md) |
+

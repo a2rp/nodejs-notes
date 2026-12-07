@@ -1,4 +1,4 @@
-# Chapter 044 - Design a REST API
+﻿# Chapter 044 - Design a REST API
 
 | Previous: [Chapter 043 - Add Express Middleware](./043-add-express-middleware.md) | [Course home](../README.md) | Next: [Chapter 045 - Protect an API with Authentication](./045-protect-an-api-with-authentication.md) |
 
@@ -65,3 +65,4 @@ Design endpoints for listing, viewing, creating, updating, and deleting books.
 - Design routes and responses consistently.
 
 | Previous: [Chapter 043 - Add Express Middleware](./043-add-express-middleware.md) | [Course home](../README.md) | Next: [Chapter 045 - Protect an API with Authentication](./045-protect-an-api-with-authentication.md) |
+

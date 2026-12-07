@@ -1,6 +1,6 @@
-# Chapter 097 - Compress Data with Zlib
+﻿# Chapter 097 - Compress Data with Zlib
 
-| Previous: [Chapter 096 - Build TCP Connections](./096-build-tcp-connections.md) | [Course home](../README.md) | Next: [Chapter 098 - Build a Complete Node.js Service](./098-build-a-complete-node.js-service.md) |
+| Previous: [Chapter 096 - Build TCP Connections](./096-build-tcp-connections.md) | [Course home](../README.md) | Next: [Chapter 098 - Build a Complete Node.js Service](./098-build-a-complete-nodejs-service.md) |
 
 **Section:** Networking  
 **Prerequisites:** Streams, HTTP, and asynchronous error handling  
@@ -73,4 +73,5 @@ Compress a file and verify the output can be decompressed.
 - Use streams and pipeline for large data.
 - Build complete services from testable layers with safe operations.
 
-| Previous: [Chapter 096 - Build TCP Connections](./096-build-tcp-connections.md) | [Course home](../README.md) | Next: [Chapter 098 - Build a Complete Node.js Service](./098-build-a-complete-node.js-service.md) |
+| Previous: [Chapter 096 - Build TCP Connections](./096-build-tcp-connections.md) | [Course home](../README.md) | Next: [Chapter 098 - Build a Complete Node.js Service](./098-build-a-complete-nodejs-service.md) |
+

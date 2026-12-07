@@ -1,6 +1,6 @@
-# Chapter 074 - Debug Node.js Applications
+﻿# Chapter 074 - Debug Node.js Applications
 
-| Previous: [Chapter 073 - Use WebSockets Directly](./073-use-websockets-directly.md) | [Course home](../README.md) | Next: [Chapter 075 - Test Node.js Code](./075-test-node.js-code.md) |
+| Previous: [Chapter 073 - Use WebSockets Directly](./073-use-websockets-directly.md) | [Course home](../README.md) | Next: [Chapter 075 - Test Node.js Code](./075-test-nodejs-code.md) |
 
 **Section:** Quality and testing  
 **Prerequisites:** HTTP APIs, asynchronous JavaScript, and error handling  
@@ -73,4 +73,5 @@ Create a debugging checklist for a request that intermittently fails.
 - Apply authorization and resource limits.
 - Reproduce, observe, fix, and verify.
 
-| Previous: [Chapter 073 - Use WebSockets Directly](./073-use-websockets-directly.md) | [Course home](../README.md) | Next: [Chapter 075 - Test Node.js Code](./075-test-node.js-code.md) |
+| Previous: [Chapter 073 - Use WebSockets Directly](./073-use-websockets-directly.md) | [Course home](../README.md) | Next: [Chapter 075 - Test Node.js Code](./075-test-nodejs-code.md) |
+

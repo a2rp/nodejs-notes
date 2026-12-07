@@ -1,6 +1,6 @@
-# Chapter 083 - Deploy a Modern Node.js App
+﻿# Chapter 083 - Deploy a Modern Node.js App
 
-| Previous: [Chapter 082 - Secure a Node.js Application](./082-secure-a-node.js-application.md) | [Course home](../README.md) | Next: [Chapter 084 - Add Structured Logging](./084-add-structured-logging.md) |
+| Previous: [Chapter 082 - Secure a Node.js Application](./082-secure-a-nodejs-application.md) | [Course home](../README.md) | Next: [Chapter 084 - Add Structured Logging](./084-add-structured-logging.md) |
 
 **Section:** Deployment and operations  
 **Prerequisites:** Node.js server, environment configuration, and basic HTTP  
@@ -69,4 +69,5 @@ Create a production deployment checklist.
 - Use logs, metrics, and traces with privacy in mind.
 - Measure real bottlenecks before changing code.
 
-| Previous: [Chapter 082 - Secure a Node.js Application](./082-secure-a-node.js-application.md) | [Course home](../README.md) | Next: [Chapter 084 - Add Structured Logging](./084-add-structured-logging.md) |
+| Previous: [Chapter 082 - Secure a Node.js Application](./082-secure-a-nodejs-application.md) | [Course home](../README.md) | Next: [Chapter 084 - Add Structured Logging](./084-add-structured-logging.md) |
+

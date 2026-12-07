@@ -1,6 +1,6 @@
-# Chapter 036 - Use Modern JavaScript Features
+﻿# Chapter 036 - Use Modern JavaScript Features
 
-| Previous: [Chapter 035 - Build Command Line Prompts](./035-build-command-line-prompts.md) | [Course home](../README.md) | Next: [Chapter 037 - Manage Child Processes](./037-manage-child-processes.md) |
+| Previous: [Chapter 035 - Build Command Line Prompts](./035-build-command-line-prompts.md) | [Course home](../README.md) | Next: [Chapter 037 - Manage Child Processes](./037-manage-node-processes.md) |
 
 **Section:** JavaScript foundations  
 **Prerequisites:** JavaScript fundamentals  
@@ -67,4 +67,5 @@ Transform a list of products into labels containing each name and price, while s
 - Validate boundaries and handle errors intentionally.
 - Keep examples testable and readable.
 
-| Previous: [Chapter 035 - Build Command Line Prompts](./035-build-command-line-prompts.md) | [Course home](../README.md) | Next: [Chapter 037 - Manage Child Processes](./037-manage-child-processes.md) |
+| Previous: [Chapter 035 - Build Command Line Prompts](./035-build-command-line-prompts.md) | [Course home](../README.md) | Next: [Chapter 037 - Manage Child Processes](./037-manage-node-processes.md) |
+

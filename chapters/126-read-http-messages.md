@@ -1,6 +1,6 @@
-# Chapter 126 - Read HTTP Messages
+﻿# Chapter 126 - Read HTTP Messages
 
-| Previous: [Chapter 125 - Build HTTP Responses](./125-build-http-responses.md) | [Course home](../README.md) | Next: [Chapter 127 - Create Command Line Interfaces](./127-create-command-line-interfaces.md) |
+| Previous: [Chapter 125 - Build HTTP Responses](./125-build-http-responses.md) | [Course home](../README.md) | Next: [Chapter 127 - Create Command Line Interfaces](./127-build-command-line-interfaces.md) |
 
 **Section:** API reference  
 **Prerequisites:** HTTP methods, headers, streams, and event handling  
@@ -72,4 +72,5 @@ Create a JSON request parser with a 100 KB cap.
 - Bound work and set timeouts.
 - Consume or close streams deliberately.
 
-| Previous: [Chapter 125 - Build HTTP Responses](./125-build-http-responses.md) | [Course home](../README.md) | Next: [Chapter 127 - Create Command Line Interfaces](./127-create-command-line-interfaces.md) |
+| Previous: [Chapter 125 - Build HTTP Responses](./125-build-http-responses.md) | [Course home](../README.md) | Next: [Chapter 127 - Create Command Line Interfaces](./127-build-command-line-interfaces.md) |
+

@@ -1,6 +1,6 @@
-# Chapter 127 - Build Command Line Interfaces
+﻿# Chapter 127 - Build Command Line Interfaces
 
-| Previous: [Chapter 126 - Read HTTP Messages](./126-read-http-messages.md) | [Course home](../README.md) | Next: [Chapter 128 - Choose a Node.js Coding Workspace](./128-choose-a-node.js-coding-workspace.md) |
+| Previous: [Chapter 126 - Read HTTP Messages](./126-read-http-messages.md) | [Course home](../README.md) | Next: [Chapter 128 - Choose a Node.js Coding Workspace](./128-choose-a-nodejs-coding-workspace.md) |
 
 **Section:** API reference  
 **Prerequisites:** Node.js basics, terminal use, and JavaScript functions  
@@ -72,4 +72,5 @@ Create a CLI that asks for a task title and refuses an empty answer.
 - Run and inspect examples, not just read them.
 - Explain and test every answer.
 
-| Previous: [Chapter 126 - Read HTTP Messages](./126-read-http-messages.md) | [Course home](../README.md) | Next: [Chapter 128 - Choose a Node.js Coding Workspace](./128-choose-a-node.js-coding-workspace.md) |
+| Previous: [Chapter 126 - Read HTTP Messages](./126-read-http-messages.md) | [Course home](../README.md) | Next: [Chapter 128 - Choose a Node.js Coding Workspace](./128-choose-a-nodejs-coding-workspace.md) |
+

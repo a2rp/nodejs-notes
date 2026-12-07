@@ -1,6 +1,6 @@
-# Chapter 133 - Follow the Node.js Syllabus
+﻿# Chapter 133 - Follow the Node.js Syllabus
 
-| Previous: [Chapter 132 - Solve Node.js Practice Problems](./132-solve-node.js-practice-problems.md) | [Course home](../README.md) | Next: [Chapter 134 - Follow a Node.js Study Plan](./134-follow-a-node.js-study-plan.md) |
+| Previous: [Chapter 132 - Solve Node.js Practice Problems](./132-solve-nodejs-practice-problems.md) | [Course home](../README.md) | Next: [Chapter 134 - Follow a Node.js Study Plan](./134-follow-a-nodejs-study-plan.md) |
 
 **Section:** Course roadmap  
 **Prerequisites:** Core Node.js and the related chapters in this course  
@@ -74,4 +74,5 @@ Map a simple task API to the syllabus sections it needs.
 - Include boundary and failure cases.
 - Revisit mistakes until you can solve a variation independently.
 
-| Previous: [Chapter 132 - Solve Node.js Practice Problems](./132-solve-node.js-practice-problems.md) | [Course home](../README.md) | Next: [Chapter 134 - Follow a Node.js Study Plan](./134-follow-a-node.js-study-plan.md) |
+| Previous: [Chapter 132 - Solve Node.js Practice Problems](./132-solve-nodejs-practice-problems.md) | [Course home](../README.md) | Next: [Chapter 134 - Follow a Node.js Study Plan](./134-follow-a-nodejs-study-plan.md) |
+

@@ -1,6 +1,6 @@
-# Chapter 033 - Check Program Assumptions
+﻿# Chapter 033 - Check Program Assumptions
 
-| Previous: [Chapter 032 - Resolve Network Names with DNS](./032-resolve-network-names-with-dns.md) | [Course home](../README.md) | Next: [Chapter 034 - Build Command Line Prompts](./034-build-command-line-prompts.md) |
+| Previous: [Chapter 032 - Resolve Network Names with DNS](./032-resolve-network-names-with-dns.md) | [Course home](../README.md) | Next: [Chapter 034 - Build Command Line Prompts](./034-use-the-util-module.md) |
 
 **Section:** Core modules  
 **Prerequisites:** JavaScript fundamentals  
@@ -67,4 +67,5 @@ Write a tested helper that calculates the average of a non-empty array.
 - Validate boundaries and handle errors intentionally.
 - Keep examples testable and readable.
 
-| Previous: [Chapter 032 - Resolve Network Names with DNS](./032-resolve-network-names-with-dns.md) | [Course home](../README.md) | Next: [Chapter 034 - Build Command Line Prompts](./034-build-command-line-prompts.md) |
+| Previous: [Chapter 032 - Resolve Network Names with DNS](./032-resolve-network-names-with-dns.md) | [Course home](../README.md) | Next: [Chapter 034 - Build Command Line Prompts](./034-use-the-util-module.md) |
+

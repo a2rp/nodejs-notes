@@ -1,4 +1,4 @@
-# Chapter 019 - Manage Project Dependencies
+﻿# Chapter 019 - Manage Project Dependencies
 
 | Previous: [Chapter 018 - Create Useful npm Scripts](./018-create-useful-npm-scripts.md) | [Course home](../README.md) | Next: [Chapter 020 - Publish a Reusable Package](./020-publish-a-reusable-package.md) |
 
@@ -65,3 +65,4 @@ Audit a small project: identify direct dependencies, inspect why each is needed,
 - Prefer a small, reviewed dependency and release surface.
 
 | Previous: [Chapter 018 - Create Useful npm Scripts](./018-create-useful-npm-scripts.md) | [Course home](../README.md) | Next: [Chapter 020 - Publish a Reusable Package](./020-publish-a-reusable-package.md) |
+

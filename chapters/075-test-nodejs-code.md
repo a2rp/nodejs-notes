@@ -1,6 +1,6 @@
-# Chapter 075 - Test Node.js Code
+﻿# Chapter 075 - Test Node.js Code
 
-| Previous: [Chapter 074 - Debug Node.js Applications](./074-debug-node.js-applications.md) | [Course home](../README.md) | Next: [Chapter 076 - Select Testing Approaches](./076-select-testing-approaches.md) |
+| Previous: [Chapter 074 - Debug Node.js Applications](./074-debug-nodejs-applications.md) | [Course home](../README.md) | Next: [Chapter 076 - Select Testing Approaches](./076-select-testing-approaches.md) |
 
 **Section:** Quality and testing  
 **Prerequisites:** JavaScript functions and basic assertions  
@@ -70,4 +70,5 @@ Create a test table for a price calculation.
 - Assert behavior with clear names and deterministic inputs.
 - Make cleanup and test isolation part of the design.
 
-| Previous: [Chapter 074 - Debug Node.js Applications](./074-debug-node.js-applications.md) | [Course home](../README.md) | Next: [Chapter 076 - Select Testing Approaches](./076-select-testing-approaches.md) |
+| Previous: [Chapter 074 - Debug Node.js Applications](./074-debug-nodejs-applications.md) | [Course home](../README.md) | Next: [Chapter 076 - Select Testing Approaches](./076-select-testing-approaches.md) |
+

@@ -1,4 +1,4 @@
-# Chapter 086 - Measure Node.js Performance
+﻿# Chapter 086 - Measure Node.js Performance
 
 | Previous: [Chapter 085 - Observe Application Health](./085-observe-application-health.md) | [Course home](../README.md) | Next: [Chapter 087 - Run Child Processes](./087-run-child-processes.md) |
 
@@ -68,3 +68,4 @@ Create a benchmark plan for an API endpoint.
 - Measure real bottlenecks before changing code.
 
 | Previous: [Chapter 085 - Observe Application Health](./085-observe-application-health.md) | [Course home](../README.md) | Next: [Chapter 087 - Run Child Processes](./087-run-child-processes.md) |
+

@@ -1,6 +1,6 @@
-# Chapter 018 - Create Useful npm Scripts
+﻿# Chapter 018 - Create Useful npm Scripts
 
-| Previous: [Chapter 017 - Understand package.json](./017-understand-package.json.md) | [Course home](../README.md) | Next: [Chapter 019 - Manage Project Dependencies](./019-manage-project-dependencies.md) |
+| Previous: [Chapter 017 - Understand package.json](./017-understand-package-json.md) | [Course home](../README.md) | Next: [Chapter 019 - Manage Project Dependencies](./019-manage-project-dependencies.md) |
 
 **Section:** Project workflow  
 **Prerequisites:** Node.js basics and terminal use  
@@ -67,4 +67,5 @@ Design a repeatable workflow with start, dev, test, and lint commands.
 - Validate changes with the commands the project documents.
 - Prefer a small, reviewed dependency and release surface.
 
-| Previous: [Chapter 017 - Understand package.json](./017-understand-package.json.md) | [Course home](../README.md) | Next: [Chapter 019 - Manage Project Dependencies](./019-manage-project-dependencies.md) |
+| Previous: [Chapter 017 - Understand package.json](./017-understand-package-json.md) | [Course home](../README.md) | Next: [Chapter 019 - Manage Project Dependencies](./019-manage-project-dependencies.md) |
+

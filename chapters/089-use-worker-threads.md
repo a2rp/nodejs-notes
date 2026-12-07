@@ -1,4 +1,4 @@
-# Chapter 089 - Use Worker Threads
+﻿# Chapter 089 - Use Worker Threads
 
 | Previous: [Chapter 088 - Scale with Cluster Workers](./088-scale-with-cluster-workers.md) | [Course home](../README.md) | Next: [Chapter 090 - Design Microservices](./090-design-microservices.md) |
 
@@ -73,3 +73,4 @@ Design a worker pool for image resizing.
 - Measure resource use and operational complexity.
 
 | Previous: [Chapter 088 - Scale with Cluster Workers](./088-scale-with-cluster-workers.md) | [Course home](../README.md) | Next: [Chapter 090 - Design Microservices](./090-design-microservices.md) |
+

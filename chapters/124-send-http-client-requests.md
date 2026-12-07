@@ -1,4 +1,4 @@
-# Chapter 124 - Send HTTP Client Requests
+﻿# Chapter 124 - Send HTTP Client Requests
 
 | Previous: [Chapter 123 - Reuse Connections with HTTP Agents](./123-reuse-connections-with-http-agents.md) | [Course home](../README.md) | Next: [Chapter 125 - Build HTTP Responses](./125-build-http-responses.md) |
 
@@ -77,3 +77,4 @@ Write a JSON POST helper that times out and rejects non-success status.
 - Consume or close streams deliberately.
 
 | Previous: [Chapter 123 - Reuse Connections with HTTP Agents](./123-reuse-connections-with-http-agents.md) | [Course home](../README.md) | Next: [Chapter 125 - Build HTTP Responses](./125-build-http-responses.md) |
+

@@ -1,6 +1,6 @@
-# Chapter 081 - Automate Checks with CI/CD
+﻿# Chapter 081 - Automate Checks with CI/CD
 
-| Previous: [Chapter 080 - Separate Development and Production](./080-separate-development-and-production.md) | [Course home](../README.md) | Next: [Chapter 082 - Secure a Node.js Application](./082-secure-a-node.js-application.md) |
+| Previous: [Chapter 080 - Separate Development and Production](./080-separate-development-and-production.md) | [Course home](../README.md) | Next: [Chapter 082 - Secure a Node.js Application](./082-secure-a-nodejs-application.md) |
 
 **Section:** Production readiness  
 **Prerequisites:** Node.js application setup and automated tests  
@@ -73,4 +73,5 @@ Design a CI workflow that runs lint, tests, and build.
 - Apply least privilege and protect secrets.
 - Automate checks while keeping deployment controlled.
 
-| Previous: [Chapter 080 - Separate Development and Production](./080-separate-development-and-production.md) | [Course home](../README.md) | Next: [Chapter 082 - Secure a Node.js Application](./082-secure-a-node.js-application.md) |
+| Previous: [Chapter 080 - Separate Development and Production](./080-separate-development-and-production.md) | [Course home](../README.md) | Next: [Chapter 082 - Secure a Node.js Application](./082-secure-a-nodejs-application.md) |
+

@@ -1,4 +1,4 @@
-# Chapter 116 - Create Message Authentication Codes
+﻿# Chapter 116 - Create Message Authentication Codes
 
 | Previous: [Chapter 115 - Create Cryptographic Hashes](./115-create-cryptographic-hashes.md) | [Course home](../README.md) | Next: [Chapter 117 - Sign Data with a Private Key](./117-sign-data-with-a-private-key.md) |
 
@@ -71,3 +71,4 @@ Design a signed webhook verifier.
 - Reject invalid or altered data.
 
 | Previous: [Chapter 115 - Create Cryptographic Hashes](./115-create-cryptographic-hashes.md) | [Course home](../README.md) | Next: [Chapter 117 - Sign Data with a Private Key](./117-sign-data-with-a-private-key.md) |
+

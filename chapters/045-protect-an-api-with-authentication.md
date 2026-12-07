@@ -1,6 +1,6 @@
-# Chapter 045 - Protect an API with Authentication
+﻿# Chapter 045 - Protect an API with Authentication
 
-| Previous: [Chapter 044 - Design a REST API](./044-design-a-rest-api.md) | [Course home](../README.md) | Next: [Chapter 046 - Connect a Frontend to Node.js](./046-connect-a-frontend-to-node.js.md) |
+| Previous: [Chapter 044 - Design a REST API](./044-design-a-rest-api.md) | [Course home](../README.md) | Next: [Chapter 046 - Connect a Frontend to Node.js](./046-connect-a-frontend-to-nodejs.md) |
 
 **Section:** Express and API design  
 **Prerequisites:** Express routes, HTTP, and asynchronous functions  
@@ -71,4 +71,5 @@ Design a route guard for an authenticated user's own task records.
 - Parameterize database values and restrict credentials.
 - Keep route behavior testable and errors safe.
 
-| Previous: [Chapter 044 - Design a REST API](./044-design-a-rest-api.md) | [Course home](../README.md) | Next: [Chapter 046 - Connect a Frontend to Node.js](./046-connect-a-frontend-to-node.js.md) |
+| Previous: [Chapter 044 - Design a REST API](./044-design-a-rest-api.md) | [Course home](../README.md) | Next: [Chapter 046 - Connect a Frontend to Node.js](./046-connect-a-frontend-to-nodejs.md) |
+

@@ -1,4 +1,4 @@
-# Chapter 035 - Build Command Line Prompts
+﻿# Chapter 035 - Build Command Line Prompts
 
 | Previous: [Chapter 034 - Use the util Module](./034-use-the-util-module.md) | [Course home](../README.md) | Next: [Chapter 036 - Use Modern JavaScript Features](./036-use-modern-javascript-features.md) |
 
@@ -73,3 +73,4 @@ Build a prompt that repeatedly asks for a menu choice until the user enters 1, 2
 - Keep examples testable and readable.
 
 | Previous: [Chapter 034 - Use the util Module](./034-use-the-util-module.md) | [Course home](../README.md) | Next: [Chapter 036 - Use Modern JavaScript Features](./036-use-modern-javascript-features.md) |
+

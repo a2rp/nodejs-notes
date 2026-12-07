@@ -1,4 +1,4 @@
-# Chapter 100 - Understand GPIO Pins
+﻿# Chapter 100 - Understand GPIO Pins
 
 | Previous: [Chapter 099 - Start Raspberry Pi Projects](./099-start-raspberry-pi-projects.md) | [Course home](../README.md) | Next: [Chapter 101 - Blink an LED](./101-blink-an-led.md) |
 
@@ -71,3 +71,4 @@ Create a safe GPIO setup checklist.
 - Reset outputs and close resources reliably.
 
 | Previous: [Chapter 099 - Start Raspberry Pi Projects](./099-start-raspberry-pi-projects.md) | [Course home](../README.md) | Next: [Chapter 101 - Blink an LED](./101-blink-an-led.md) |
+

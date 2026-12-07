@@ -1,6 +1,6 @@
-# Chapter 092 - Build with HTTP2
+﻿# Chapter 092 - Build with HTTP2
 
-| Previous: [Chapter 091 - Use WebAssembly from Node.js](./091-use-webassembly-from-node.js.md) | [Course home](../README.md) | Next: [Chapter 093 - Measure Runtime Performance](./093-measure-runtime-performance.md) |
+| Previous: [Chapter 091 - Use WebAssembly from Node.js](./091-use-webassembly-from-nodejs.md) | [Course home](../README.md) | Next: [Chapter 093 - Measure Runtime Performance](./093-measure-runtime-performance.md) |
 
 **Section:** Advanced runtime  
 **Prerequisites:** Node.js fundamentals and production basics  
@@ -71,4 +71,5 @@ Plan how an application behind a proxy can support HTTP/2 safely.
 - Apply isolation and resource controls for untrusted work.
 - Measure realistic behavior before adopting complexity.
 
-| Previous: [Chapter 091 - Use WebAssembly from Node.js](./091-use-webassembly-from-node.js.md) | [Course home](../README.md) | Next: [Chapter 093 - Measure Runtime Performance](./093-measure-runtime-performance.md) |
+| Previous: [Chapter 091 - Use WebAssembly from Node.js](./091-use-webassembly-from-nodejs.md) | [Course home](../README.md) | Next: [Chapter 093 - Measure Runtime Performance](./093-measure-runtime-performance.md) |
+

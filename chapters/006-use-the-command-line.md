@@ -1,4 +1,4 @@
-# Chapter 006 - Use the Command Line
+﻿# Chapter 006 - Use the Command Line
 
 | Previous: [Chapter 005](./005-compare-node-and-the-browser.md) | [Course home](../README.md) | Next: [Chapter 007 - Understand V8](./007-understand-v8.md) |
 
@@ -104,3 +104,4 @@ node count-words.js learn Node today
 - Use process.exitCode for a meaningful command result.
 
 | Previous: [Chapter 005](./005-compare-node-and-the-browser.md) | [Course home](../README.md) | Next: [Chapter 007 - Understand V8](./007-understand-v8.md) |
+

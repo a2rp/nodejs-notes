@@ -1,6 +1,6 @@
-# Chapter 012 - Use Async and Await
+﻿# Chapter 012 - Use Async and Await
 
-| Previous: [Chapter 011 - ](./011-use-promises.md) | [Course home](../README.md) | Next: [Chapter 013 - Handle Node.js Errors](./013-handle-node-errors.md) |
+| Previous: [Chapter 011 - ](./011-use-promises.md) | [Course home](../README.md) | Next: [Chapter 013 - Handle Node.js Errors](./013-handle-errors.md) |
 
 **Section:** Asynchronous JavaScript  
 **Prerequisites:** Chapters 010-011  
@@ -118,4 +118,5 @@ async function loadDashboard() {
 - Use try/catch for local error handling and propagate failures deliberately.
 - Use Promise.all when operations are independent and all must succeed.
 
-| Previous: [Chapter 011 - ](./011-use-promises.md) | [Course home](../README.md) | Next: [Chapter 013 - Handle Node.js Errors](./013-handle-node-errors.md) |
+| Previous: [Chapter 011 - ](./011-use-promises.md) | [Course home](../README.md) | Next: [Chapter 013 - Handle Node.js Errors](./013-handle-errors.md) |
+

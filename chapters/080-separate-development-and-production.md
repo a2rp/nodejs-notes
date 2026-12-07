@@ -1,6 +1,6 @@
-# Chapter 080 - Separate Development and Production
+﻿# Chapter 080 - Separate Development and Production
 
-| Previous: [Chapter 079 - Configure Environments](./079-configure-environments.md) | [Course home](../README.md) | Next: [Chapter 081 - Automate Checks with CI/CD](./081-automate-checks-with-ci/cd.md) |
+| Previous: [Chapter 079 - Configure Environments](./079-configure-environments.md) | [Course home](../README.md) | Next: [Chapter 081 - Automate Checks with CI/CD](./081-automate-checks-with-ci-cd.md) |
 
 **Section:** Production readiness  
 **Prerequisites:** Node.js application setup and automated tests  
@@ -68,4 +68,5 @@ Prepare a checklist for promoting a release from test to production.
 - Apply least privilege and protect secrets.
 - Automate checks while keeping deployment controlled.
 
-| Previous: [Chapter 079 - Configure Environments](./079-configure-environments.md) | [Course home](../README.md) | Next: [Chapter 081 - Automate Checks with CI/CD](./081-automate-checks-with-ci/cd.md) |
+| Previous: [Chapter 079 - Configure Environments](./079-configure-environments.md) | [Course home](../README.md) | Next: [Chapter 081 - Automate Checks with CI/CD](./081-automate-checks-with-ci-cd.md) |
+

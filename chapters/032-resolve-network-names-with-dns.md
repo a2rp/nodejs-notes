@@ -1,4 +1,4 @@
-# Chapter 032 - Resolve Network Names with DNS
+﻿# Chapter 032 - Resolve Network Names with DNS
 
 | Previous: [Chapter 031 - Schedule Work with Timers](./031-schedule-work-with-timers.md) | [Course home](../README.md) | Next: [Chapter 033 - Check Program Assumptions](./033-check-program-assumptions.md) |
 
@@ -70,3 +70,4 @@ Write an async function that returns all IPv4 records for a host.
 - Test successful, invalid, and unavailable cases.
 
 | Previous: [Chapter 031 - Schedule Work with Timers](./031-schedule-work-with-timers.md) | [Course home](../README.md) | Next: [Chapter 033 - Check Program Assumptions](./033-check-program-assumptions.md) |
+

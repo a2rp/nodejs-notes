@@ -1,6 +1,6 @@
-# Chapter 130 - Check Your Knowledge with a Quiz
+﻿# Chapter 130 - Check Your Knowledge with a Quiz
 
-| Previous: [Chapter 129 - Create a Node.js Server](./129-create-a-node.js-server.md) | [Course home](../README.md) | Next: [Chapter 131 - Practice with Solved Exercises](./131-practice-with-solved-exercises.md) |
+| Previous: [Chapter 129 - Create a Node.js Server](./129-create-a-nodejs-server.md) | [Course home](../README.md) | Next: [Chapter 131 - Practice with Solved Exercises](./131-practice-with-solved-exercises.md) |
 
 **Section:** Review and assessment  
 **Prerequisites:** Node.js basics, terminal use, and JavaScript functions  
@@ -65,4 +65,5 @@ Create a 10-question review spanning modules, HTTP, promises, databases, tests, 
 - Run and inspect examples, not just read them.
 - Explain and test every answer.
 
-| Previous: [Chapter 129 - Create a Node.js Server](./129-create-a-node.js-server.md) | [Course home](../README.md) | Next: [Chapter 131 - Practice with Solved Exercises](./131-practice-with-solved-exercises.md) |
+| Previous: [Chapter 129 - Create a Node.js Server](./129-create-a-nodejs-server.md) | [Course home](../README.md) | Next: [Chapter 131 - Practice with Solved Exercises](./131-practice-with-solved-exercises.md) |
+

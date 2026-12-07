@@ -1,4 +1,4 @@
-# Chapter 013 - Handle Errors
+﻿# Chapter 013 - Handle Errors
 
 | Previous: [Chapter 012 - Use Async and Await](./012-use-async-and-await.md) | [Course home](../README.md) | Next: [Chapter 014 - Organize CommonJS Modules](./014-organize-commonjs-modules.md) |
 
@@ -102,3 +102,4 @@ function parseJson(text) {
 - Separate private logs from public responses.
 
 | Previous: [Chapter 012 - Use Async and Await](./012-use-async-and-await.md) | [Course home](../README.md) | Next: [Chapter 014 - Organize CommonJS Modules](./014-organize-commonjs-modules.md) |
+

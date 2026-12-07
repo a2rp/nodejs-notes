@@ -1,6 +1,6 @@
-# Chapter 118 - Verify Signed Data
+﻿# Chapter 118 - Verify Signed Data
 
-| Previous: [Chapter 117 - Sign Data with a Private Key](./117-sign-data-with-a-private-key.md) | [Course home](../README.md) | Next: [Chapter 119 - Work with Network Sockets](./119-work-with-network-sockets.md) |
+| Previous: [Chapter 117 - Sign Data with a Private Key](./117-sign-data-with-a-private-key.md) | [Course home](../README.md) | Next: [Chapter 119 - Work with Network Sockets](./119-use-network-sockets.md) |
 
 **Section:** Crypto reference  
 **Prerequisites:** Buffers and basic public/private key concepts  
@@ -70,4 +70,5 @@ Verify a downloaded configuration before applying it.
 - Protect keys and authenticate public-key identity.
 - Reject invalid or altered data.
 
-| Previous: [Chapter 117 - Sign Data with a Private Key](./117-sign-data-with-a-private-key.md) | [Course home](../README.md) | Next: [Chapter 119 - Work with Network Sockets](./119-work-with-network-sockets.md) |
+| Previous: [Chapter 117 - Sign Data with a Private Key](./117-sign-data-with-a-private-key.md) | [Course home](../README.md) | Next: [Chapter 119 - Work with Network Sockets](./119-use-network-sockets.md) |
+

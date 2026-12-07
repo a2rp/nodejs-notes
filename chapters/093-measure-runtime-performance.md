@@ -1,4 +1,4 @@
-# Chapter 093 - Measure Runtime Performance
+﻿# Chapter 093 - Measure Runtime Performance
 
 | Previous: [Chapter 092 - Build with HTTP2](./092-build-with-http2.md) | [Course home](../README.md) | Next: [Chapter 094 - Use the VM Module Carefully](./094-use-the-vm-module-carefully.md) |
 
@@ -74,3 +74,4 @@ Instrument an API service's expensive operation.
 - Measure realistic behavior before adopting complexity.
 
 | Previous: [Chapter 092 - Build with HTTP2](./092-build-with-http2.md) | [Course home](../README.md) | Next: [Chapter 094 - Use the VM Module Carefully](./094-use-the-vm-module-carefully.md) |
+

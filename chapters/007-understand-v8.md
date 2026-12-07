@@ -1,4 +1,4 @@
-# Chapter 007 - Understand V8
+﻿# Chapter 007 - Understand V8
 
 | Previous: [Chapter 006 - ](./006-use-the-command-line.md) | [Course home](../README.md) | Next: [Chapter 008 - Understand Node.js Architecture](./008-understand-node-architecture.md) |
 
@@ -83,3 +83,4 @@ console.log({
 - Inspect the version on the machine that actually runs the program.
 
 | Previous: [Chapter 006 - ](./006-use-the-command-line.md) | [Course home](../README.md) | Next: [Chapter 008 - Understand Node.js Architecture](./008-understand-node-architecture.md) |
+

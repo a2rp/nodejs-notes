@@ -1,4 +1,4 @@
-# Chapter 101 - Blink an LED
+﻿# Chapter 101 - Blink an LED
 
 | Previous: [Chapter 100 - Understand GPIO Pins](./100-understand-gpio-pins.md) | [Course home](../README.md) | Next: [Chapter 102 - Read a Button and Control an LED](./102-read-a-button-and-control-an-led.md) |
 
@@ -80,3 +80,4 @@ Blink an LED three times, pause, and repeat until cancelled.
 - Reset outputs and close resources reliably.
 
 | Previous: [Chapter 100 - Understand GPIO Pins](./100-understand-gpio-pins.md) | [Course home](../README.md) | Next: [Chapter 102 - Read a Button and Control an LED](./102-read-a-button-and-control-an-led.md) |
+

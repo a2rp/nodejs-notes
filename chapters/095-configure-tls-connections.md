@@ -1,4 +1,4 @@
-# Chapter 095 - Configure TLS Connections
+﻿# Chapter 095 - Configure TLS Connections
 
 | Previous: [Chapter 094 - Use the VM Module Carefully](./094-use-the-vm-module-carefully.md) | [Course home](../README.md) | Next: [Chapter 096 - Build TCP Connections](./096-build-tcp-connections.md) |
 
@@ -74,3 +74,4 @@ Create a TLS client checklist for an internal service.
 - Build complete services from testable layers with safe operations.
 
 | Previous: [Chapter 094 - Use the VM Module Carefully](./094-use-the-vm-module-carefully.md) | [Course home](../README.md) | Next: [Chapter 096 - Build TCP Connections](./096-build-tcp-connections.md) |
+

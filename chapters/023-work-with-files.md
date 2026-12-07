@@ -1,4 +1,4 @@
-# Chapter 023 - Work with Files
+﻿# Chapter 023 - Work with Files
 
 | Previous: [Chapter 022 - Secure Traffic with HTTPS](./022-secure-traffic-with-https.md) | [Course home](../README.md) | Next: [Chapter 024 - Build Safe File Paths](./024-build-safe-file-paths.md) |
 
@@ -69,3 +69,4 @@ Create a notes utility that creates a file only if it does not exist, then reads
 - Test normal, missing, and invalid cases.
 
 | Previous: [Chapter 022 - Secure Traffic with HTTPS](./022-secure-traffic-with-https.md) | [Course home](../README.md) | Next: [Chapter 024 - Build Safe File Paths](./024-build-safe-file-paths.md) |
+

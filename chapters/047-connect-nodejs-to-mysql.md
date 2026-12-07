@@ -1,6 +1,6 @@
-# Chapter 047 - Connect Node.js to MySQL
+﻿# Chapter 047 - Connect Node.js to MySQL
 
-| Previous: [Chapter 046 - Connect a Frontend to Node.js](./046-connect-a-frontend-to-node.js.md) | [Course home](../README.md) | Next: [Chapter 048 - Create a MySQL Database](./048-create-a-mysql-database.md) |
+| Previous: [Chapter 046 - Connect a Frontend to Node.js](./046-connect-a-frontend-to-nodejs.md) | [Course home](../README.md) | Next: [Chapter 048 - Create a MySQL Database](./048-create-a-mysql-database.md) |
 
 **Section:** Database applications  
 **Prerequisites:** Express routes, HTTP, and asynchronous functions  
@@ -74,4 +74,5 @@ Write a function that lists a user's tasks using a pool.
 - Parameterize database values and restrict credentials.
 - Keep route behavior testable and errors safe.
 
-| Previous: [Chapter 046 - Connect a Frontend to Node.js](./046-connect-a-frontend-to-node.js.md) | [Course home](../README.md) | Next: [Chapter 048 - Create a MySQL Database](./048-create-a-mysql-database.md) |
+| Previous: [Chapter 046 - Connect a Frontend to Node.js](./046-connect-a-frontend-to-nodejs.md) | [Course home](../README.md) | Next: [Chapter 048 - Create a MySQL Database](./048-create-a-mysql-database.md) |
+

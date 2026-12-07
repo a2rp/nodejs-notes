@@ -1,6 +1,6 @@
-# Chapter 090 - Design Microservices
+﻿# Chapter 090 - Design Microservices
 
-| Previous: [Chapter 089 - Use Worker Threads](./089-use-worker-threads.md) | [Course home](../README.md) | Next: [Chapter 091 - Use WebAssembly from Node.js](./091-use-webassembly-from-node.js.md) |
+| Previous: [Chapter 089 - Use Worker Threads](./089-use-worker-threads.md) | [Course home](../README.md) | Next: [Chapter 091 - Use WebAssembly from Node.js](./091-use-webassembly-from-nodejs.md) |
 
 **Section:** Distributed systems  
 **Prerequisites:** Processes, asynchronous JavaScript, and performance basics  
@@ -70,4 +70,5 @@ Design an order and inventory service interaction that tolerates a timeout.
 - Bound work and plan failures, cancellation, and shutdown.
 - Measure resource use and operational complexity.
 
-| Previous: [Chapter 089 - Use Worker Threads](./089-use-worker-threads.md) | [Course home](../README.md) | Next: [Chapter 091 - Use WebAssembly from Node.js](./091-use-webassembly-from-node.js.md) |
+| Previous: [Chapter 089 - Use Worker Threads](./089-use-worker-threads.md) | [Course home](../README.md) | Next: [Chapter 091 - Use WebAssembly from Node.js](./091-use-webassembly-from-nodejs.md) |
+

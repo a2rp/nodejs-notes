@@ -1,4 +1,4 @@
-# Chapter 077 - Use the Built-In Test Runner
+﻿# Chapter 077 - Use the Built-In Test Runner
 
 | Previous: [Chapter 076 - Select Testing Approaches](./076-select-testing-approaches.md) | [Course home](../README.md) | Next: [Chapter 078 - Test Browser Flows with Playwright](./078-test-browser-flows-with-playwright.md) |
 
@@ -73,3 +73,4 @@ Write tests for a function that accepts only positive integers.
 - Make cleanup and test isolation part of the design.
 
 | Previous: [Chapter 076 - Select Testing Approaches](./076-select-testing-approaches.md) | [Course home](../README.md) | Next: [Chapter 078 - Test Browser Flows with Playwright](./078-test-browser-flows-with-playwright.md) |
+

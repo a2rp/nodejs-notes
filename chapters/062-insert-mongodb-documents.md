@@ -1,4 +1,4 @@
-# Chapter 062 - Insert MongoDB Documents
+﻿# Chapter 062 - Insert MongoDB Documents
 
 | Previous: [Chapter 061 - Create a MongoDB Collection](./061-create-a-mongodb-collection.md) | [Course home](../README.md) | Next: [Chapter 063 - Find MongoDB Documents](./063-find-mongodb-documents.md) |
 
@@ -68,3 +68,4 @@ Write a function that inserts a validated task and returns its id.
 - Validate data and plan indexes and retry behavior.
 
 | Previous: [Chapter 061 - Create a MongoDB Collection](./061-create-a-mongodb-collection.md) | [Course home](../README.md) | Next: [Chapter 063 - Find MongoDB Documents](./063-find-mongodb-documents.md) |
+

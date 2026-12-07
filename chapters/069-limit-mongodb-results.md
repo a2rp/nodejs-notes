@@ -1,4 +1,4 @@
-# Chapter 069 - Limit MongoDB Results
+﻿# Chapter 069 - Limit MongoDB Results
 
 | Previous: [Chapter 068 - Update MongoDB Documents](./068-update-mongodb-documents.md) | [Course home](../README.md) | Next: [Chapter 070 - Relate MongoDB Collections](./070-relate-mongodb-collections.md) |
 
@@ -66,3 +66,4 @@ Create a list helper with a default of 20 and a maximum of 100 results.
 - Choose embedding, references, or lookup based on access patterns.
 
 | Previous: [Chapter 068 - Update MongoDB Documents](./068-update-mongodb-documents.md) | [Course home](../README.md) | Next: [Chapter 070 - Relate MongoDB Collections](./070-relate-mongodb-collections.md) |
+

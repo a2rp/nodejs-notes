@@ -1,4 +1,4 @@
-# Chapter 040 - Keep Code Style Consistent
+﻿# Chapter 040 - Keep Code Style Consistent
 
 | Previous: [Chapter 039 - Strengthen Types with TypeScript](./039-strengthen-types-with-typescript.md) | [Course home](../README.md) | Next: [Chapter 041 - Choose a Node Framework](./041-choose-a-node-framework.md) |
 
@@ -67,3 +67,4 @@ Add lint and formatting checks to a project workflow.
 - Use automated checks as feedback, not as a substitute for understanding.
 
 | Previous: [Chapter 039 - Strengthen Types with TypeScript](./039-strengthen-types-with-typescript.md) | [Course home](../README.md) | Next: [Chapter 041 - Choose a Node Framework](./041-choose-a-node-framework.md) |
+

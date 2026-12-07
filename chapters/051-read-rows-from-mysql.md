@@ -1,4 +1,4 @@
-# Chapter 051 - Read Rows from MySQL
+﻿# Chapter 051 - Read Rows from MySQL
 
 | Previous: [Chapter 050 - Insert Rows into MySQL](./050-insert-rows-into-mysql.md) | [Course home](../README.md) | Next: [Chapter 052 - Filter MySQL Rows](./052-filter-mysql-rows.md) |
 
@@ -23,7 +23,7 @@ for (const task of rows) {
 }
 ~~~
 
-Use a pool created once for the application. Bind values using the driver’s placeholders, handle database errors centrally, and close the pool during graceful shutdown.
+Use a pool created once for the application. Bind values using the driverâ€™s placeholders, handle database errors centrally, and close the pool during graceful shutdown.
 
 ## A second practical pattern
 
@@ -69,3 +69,4 @@ Build a repository function that returns a user's tasks.
 - Bound result size and make ordering explicit.
 
 | Previous: [Chapter 050 - Insert Rows into MySQL](./050-insert-rows-into-mysql.md) | [Course home](../README.md) | Next: [Chapter 052 - Filter MySQL Rows](./052-filter-mysql-rows.md) |
+

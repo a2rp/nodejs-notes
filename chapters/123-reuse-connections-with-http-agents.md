@@ -1,4 +1,4 @@
-# Chapter 123 - Reuse Connections with HTTP Agents
+﻿# Chapter 123 - Reuse Connections with HTTP Agents
 
 | Previous: [Chapter 122 - Handle HTTP Servers](./122-handle-http-servers.md) | [Course home](../README.md) | Next: [Chapter 124 - Send HTTP Client Requests](./124-send-http-client-requests.md) |
 
@@ -76,3 +76,4 @@ Configure a reusable HTTPS agent and plan its shutdown.
 - Consume or close streams deliberately.
 
 | Previous: [Chapter 122 - Handle HTTP Servers](./122-handle-http-servers.md) | [Course home](../README.md) | Next: [Chapter 124 - Send HTTP Client Requests](./124-send-http-client-requests.md) |
+

@@ -1,6 +1,6 @@
-# Chapter 046 - Connect a Frontend to Node.js
+﻿# Chapter 046 - Connect a Frontend to Node.js
 
-| Previous: [Chapter 045 - Protect an API with Authentication](./045-protect-an-api-with-authentication.md) | [Course home](../README.md) | Next: [Chapter 047 - Connect Node.js to MySQL](./047-connect-node.js-to-mysql.md) |
+| Previous: [Chapter 045 - Protect an API with Authentication](./045-protect-an-api-with-authentication.md) | [Course home](../README.md) | Next: [Chapter 047 - Connect Node.js to MySQL](./047-connect-nodejs-to-mysql.md) |
 
 **Section:** Full-stack flow  
 **Prerequisites:** Express routes, HTTP, and asynchronous functions  
@@ -71,4 +71,5 @@ Build a frontend function that submits a new task and displays validation errors
 - Parameterize database values and restrict credentials.
 - Keep route behavior testable and errors safe.
 
-| Previous: [Chapter 045 - Protect an API with Authentication](./045-protect-an-api-with-authentication.md) | [Course home](../README.md) | Next: [Chapter 047 - Connect Node.js to MySQL](./047-connect-node.js-to-mysql.md) |
+| Previous: [Chapter 045 - Protect an API with Authentication](./045-protect-an-api-with-authentication.md) | [Course home](../README.md) | Next: [Chapter 047 - Connect Node.js to MySQL](./047-connect-nodejs-to-mysql.md) |
+

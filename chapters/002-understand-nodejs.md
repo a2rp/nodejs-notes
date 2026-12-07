@@ -1,4 +1,4 @@
-# Chapter 002 - Understand Node.js
+﻿# Chapter 002 - Understand Node.js
 
 | Previous: [Chapter 001 - Follow the Node.js Learning Roadmap](./001-follow-the-nodejs-learning-roadmap.md) | [Course home](../README.md) | Next: [Chapter 003 - Set Up Node.js](./003-set-up-nodejs.md) |
 
@@ -85,3 +85,4 @@ console.log("Hello, " + name + "!");
 - A web framework is an additional layer built on top of Node.js.
 
 | Previous: [Chapter 001 - Follow the Node.js Learning Roadmap](./001-follow-the-nodejs-learning-roadmap.md) | [Course home](../README.md) | Next: [Chapter 003 - Set Up Node.js](./003-set-up-nodejs.md) |
+

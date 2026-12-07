@@ -1,4 +1,4 @@
-# Chapter 043 - Add Express Middleware
+﻿# Chapter 043 - Add Express Middleware
 
 | Previous: [Chapter 042 - Build Your First Express App](./042-build-your-first-express-app.md) | [Course home](../README.md) | Next: [Chapter 044 - Design a REST API](./044-design-a-rest-api.md) |
 
@@ -73,3 +73,4 @@ Add request timing middleware that adds an X-Response-Time header.
 - Design routes and responses consistently.
 
 | Previous: [Chapter 042 - Build Your First Express App](./042-build-your-first-express-app.md) | [Course home](../README.md) | Next: [Chapter 044 - Design a REST API](./044-design-a-rest-api.md) |
+

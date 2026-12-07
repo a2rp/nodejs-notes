@@ -1,4 +1,4 @@
-# Chapter 028 - Process Data with Streams
+﻿# Chapter 028 - Process Data with Streams
 
 | Previous: [Chapter 027 - Work with Events](./027-work-with-events.md) | [Course home](../README.md) | Next: [Chapter 029 - Work with Buffers](./029-work-with-buffers.md) |
 
@@ -71,3 +71,4 @@ Copy a large file using a read stream and write stream.
 - Prefer reusable functions and test normal and edge cases.
 
 | Previous: [Chapter 027 - Work with Events](./027-work-with-events.md) | [Course home](../README.md) | Next: [Chapter 029 - Work with Buffers](./029-work-with-buffers.md) |
+

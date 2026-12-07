@@ -1,4 +1,4 @@
-# Chapter 070 - Relate MongoDB Collections
+﻿# Chapter 070 - Relate MongoDB Collections
 
 | Previous: [Chapter 069 - Limit MongoDB Results](./069-limit-mongodb-results.md) | [Course home](../README.md) | Next: [Chapter 071 - Build a GraphQL API](./071-build-a-graphql-api.md) |
 
@@ -73,3 +73,4 @@ Return recent orders with customer display names.
 - Choose embedding, references, or lookup based on access patterns.
 
 | Previous: [Chapter 069 - Limit MongoDB Results](./069-limit-mongodb-results.md) | [Course home](../README.md) | Next: [Chapter 071 - Build a GraphQL API](./071-build-a-graphql-api.md) |
+

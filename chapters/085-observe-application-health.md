@@ -1,6 +1,6 @@
-# Chapter 085 - Observe Application Health
+﻿# Chapter 085 - Observe Application Health
 
-| Previous: [Chapter 084 - Add Structured Logging](./084-add-structured-logging.md) | [Course home](../README.md) | Next: [Chapter 086 - Measure Node.js Performance](./086-measure-node.js-performance.md) |
+| Previous: [Chapter 084 - Add Structured Logging](./084-add-structured-logging.md) | [Course home](../README.md) | Next: [Chapter 086 - Measure Node.js Performance](./086-measure-nodejs-performance.md) |
 
 **Section:** Deployment and operations  
 **Prerequisites:** Node.js server, environment configuration, and basic HTTP  
@@ -71,4 +71,5 @@ Design health indicators for an API with a database and queue.
 - Use logs, metrics, and traces with privacy in mind.
 - Measure real bottlenecks before changing code.
 
-| Previous: [Chapter 084 - Add Structured Logging](./084-add-structured-logging.md) | [Course home](../README.md) | Next: [Chapter 086 - Measure Node.js Performance](./086-measure-node.js-performance.md) |
+| Previous: [Chapter 084 - Add Structured Logging](./084-add-structured-logging.md) | [Course home](../README.md) | Next: [Chapter 086 - Measure Node.js Performance](./086-measure-nodejs-performance.md) |
+

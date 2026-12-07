@@ -1,6 +1,6 @@
-# Chapter 071 - Build a GraphQL API
+﻿# Chapter 071 - Build a GraphQL API
 
-| Previous: [Chapter 070 - Relate MongoDB Collections](./070-relate-mongodb-collections.md) | [Course home](../README.md) | Next: [Chapter 072 - Add Realtime Events with Socket.IO](./072-add-realtime-events-with-socket.io.md) |
+| Previous: [Chapter 070 - Relate MongoDB Collections](./070-relate-mongodb-collections.md) | [Course home](../README.md) | Next: [Chapter 072 - Add Realtime Events with Socket.IO](./072-add-realtime-events-with-socketio.md) |
 
 **Section:** API styles  
 **Prerequisites:** HTTP APIs, asynchronous JavaScript, and error handling  
@@ -70,4 +70,5 @@ Design a query that lists a user's tasks with a bounded page size.
 - Apply authorization and resource limits.
 - Reproduce, observe, fix, and verify.
 
-| Previous: [Chapter 070 - Relate MongoDB Collections](./070-relate-mongodb-collections.md) | [Course home](../README.md) | Next: [Chapter 072 - Add Realtime Events with Socket.IO](./072-add-realtime-events-with-socket.io.md) |
+| Previous: [Chapter 070 - Relate MongoDB Collections](./070-relate-mongodb-collections.md) | [Course home](../README.md) | Next: [Chapter 072 - Add Realtime Events with Socket.IO](./072-add-realtime-events-with-socketio.md) |
+

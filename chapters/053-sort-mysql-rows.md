@@ -1,4 +1,4 @@
-# Chapter 053 - Sort MySQL Rows
+﻿# Chapter 053 - Sort MySQL Rows
 
 | Previous: [Chapter 052 - Filter MySQL Rows](./052-filter-mysql-rows.md) | [Course home](../README.md) | Next: [Chapter 054 - Delete MySQL Rows](./054-delete-mysql-rows.md) |
 
@@ -65,3 +65,4 @@ Allow sorting tasks by title or date from a query parameter.
 - Treat schema destruction as a reviewed migration.
 
 | Previous: [Chapter 052 - Filter MySQL Rows](./052-filter-mysql-rows.md) | [Course home](../README.md) | Next: [Chapter 054 - Delete MySQL Rows](./054-delete-mysql-rows.md) |
+

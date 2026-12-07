@@ -1,6 +1,6 @@
-# Chapter 110 - Use Worker Threads Correctly
+﻿# Chapter 110 - Use Worker Threads Correctly
 
-| Previous: [Chapter 109 - Use EventEmitter Correctly](./109-use-eventemitter-correctly.md) | [Course home](../README.md) | Next: [Chapter 111 - Use Cipher APIs Safely](./111-use-cipher-apis-safely.md) |
+| Previous: [Chapter 109 - Use EventEmitter Correctly](./109-use-eventemitter-correctly.md) | [Course home](../README.md) | Next: [Chapter 111 - Use Cipher APIs Safely](./111-encrypt-with-cipher-apis.md) |
 
 **Section:** Reference guide  
 **Prerequisites:** Node.js fundamentals and asynchronous programming  
@@ -68,4 +68,5 @@ Design a worker pool API that rejects work after shutdown.
 - Build a small example before adopting a pattern.
 - Include solved practice and failure cases in your review.
 
-| Previous: [Chapter 109 - Use EventEmitter Correctly](./109-use-eventemitter-correctly.md) | [Course home](../README.md) | Next: [Chapter 111 - Use Cipher APIs Safely](./111-use-cipher-apis-safely.md) |
+| Previous: [Chapter 109 - Use EventEmitter Correctly](./109-use-eventemitter-correctly.md) | [Course home](../README.md) | Next: [Chapter 111 - Use Cipher APIs Safely](./111-encrypt-with-cipher-apis.md) |
+

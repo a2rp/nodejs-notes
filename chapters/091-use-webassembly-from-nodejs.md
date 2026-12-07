@@ -1,4 +1,4 @@
-# Chapter 091 - Use WebAssembly from Node.js
+﻿# Chapter 091 - Use WebAssembly from Node.js
 
 | Previous: [Chapter 090 - Design Microservices](./090-design-microservices.md) | [Course home](../README.md) | Next: [Chapter 092 - Build with HTTP2](./092-build-with-http2.md) |
 
@@ -68,3 +68,4 @@ Plan a benchmark comparing JavaScript and a WebAssembly implementation.
 - Measure realistic behavior before adopting complexity.
 
 | Previous: [Chapter 090 - Design Microservices](./090-design-microservices.md) | [Course home](../README.md) | Next: [Chapter 092 - Build with HTTP2](./092-build-with-http2.md) |
+

@@ -1,6 +1,6 @@
-# Chapter 082 - Secure a Node.js Application
+﻿# Chapter 082 - Secure a Node.js Application
 
-| Previous: [Chapter 081 - Automate Checks with CI/CD](./081-automate-checks-with-ci/cd.md) | [Course home](../README.md) | Next: [Chapter 083 - Deploy a Modern Node.js App](./083-deploy-a-modern-node.js-app.md) |
+| Previous: [Chapter 081 - Automate Checks with CI/CD](./081-automate-checks-with-ci-cd.md) | [Course home](../README.md) | Next: [Chapter 083 - Deploy a Modern Node.js App](./083-deploy-a-modern-nodejs-app.md) |
 
 **Section:** Security  
 **Prerequisites:** Node.js application setup and automated tests  
@@ -70,4 +70,5 @@ Create a security checklist for a JSON endpoint.
 - Apply least privilege and protect secrets.
 - Automate checks while keeping deployment controlled.
 
-| Previous: [Chapter 081 - Automate Checks with CI/CD](./081-automate-checks-with-ci/cd.md) | [Course home](../README.md) | Next: [Chapter 083 - Deploy a Modern Node.js App](./083-deploy-a-modern-node.js-app.md) |
+| Previous: [Chapter 081 - Automate Checks with CI/CD](./081-automate-checks-with-ci-cd.md) | [Course home](../README.md) | Next: [Chapter 083 - Deploy a Modern Node.js App](./083-deploy-a-modern-nodejs-app.md) |
+

@@ -1,4 +1,4 @@
-# Chapter 102 - Read a Button and Control an LED
+﻿# Chapter 102 - Read a Button and Control an LED
 
 | Previous: [Chapter 101 - Blink an LED](./101-blink-an-led.md) | [Course home](../README.md) | Next: [Chapter 103 - Build a Flowing LED Pattern](./103-build-a-flowing-led-pattern.md) |
 
@@ -75,3 +75,4 @@ Turn on an LED only while a debounced button is pressed.
 - Reset outputs and close resources reliably.
 
 | Previous: [Chapter 101 - Blink an LED](./101-blink-an-led.md) | [Course home](../README.md) | Next: [Chapter 103 - Build a Flowing LED Pattern](./103-build-a-flowing-led-pattern.md) |
+

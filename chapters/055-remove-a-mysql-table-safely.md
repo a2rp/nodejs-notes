@@ -1,4 +1,4 @@
-# Chapter 055 - Remove a MySQL Table Safely
+﻿# Chapter 055 - Remove a MySQL Table Safely
 
 | Previous: [Chapter 054 - Delete MySQL Rows](./054-delete-mysql-rows.md) | [Course home](../README.md) | Next: [Chapter 056 - Update MySQL Rows](./056-update-mysql-rows.md) |
 
@@ -63,3 +63,4 @@ Write a safe migration checklist before removing a deprecated table.
 - Treat schema destruction as a reviewed migration.
 
 | Previous: [Chapter 054 - Delete MySQL Rows](./054-delete-mysql-rows.md) | [Course home](../README.md) | Next: [Chapter 056 - Update MySQL Rows](./056-update-mysql-rows.md) |
+

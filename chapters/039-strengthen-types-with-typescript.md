@@ -1,4 +1,4 @@
-# Chapter 039 - Strengthen Types with TypeScript
+﻿# Chapter 039 - Strengthen Types with TypeScript
 
 | Previous: [Chapter 038 - Add TypeScript to a Project](./038-add-typescript-to-a-project.md) | [Course home](../README.md) | Next: [Chapter 040 - Keep Code Style Consistent](./040-keep-code-style-consistent.md) |
 
@@ -70,3 +70,4 @@ Model a paginated response generic over its item type.
 - Use automated checks as feedback, not as a substitute for understanding.
 
 | Previous: [Chapter 038 - Add TypeScript to a Project](./038-add-typescript-to-a-project.md) | [Course home](../README.md) | Next: [Chapter 040 - Keep Code Style Consistent](./040-keep-code-style-consistent.md) |
+

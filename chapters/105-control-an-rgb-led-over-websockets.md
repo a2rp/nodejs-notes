@@ -1,4 +1,4 @@
-# Chapter 105 - Control an RGB LED over WebSockets
+﻿# Chapter 105 - Control an RGB LED over WebSockets
 
 | Previous: [Chapter 104 - Connect a Pi Web Server to WebSockets](./104-connect-a-pi-web-server-to-websockets.md) | [Course home](../README.md) | Next: [Chapter 106 - Choose Raspberry Pi Components](./106-choose-raspberry-pi-components.md) |
 
@@ -57,7 +57,7 @@ Name one physical safety check.
 
 Accept a WebSocket color command and safely update all three channels.
 
-**Solved solution:** Validate a strict object with integer channel values in the 0–255 range, authorize the client, update each PWM output through the board adapter, and acknowledge the resulting color.
+**Solved solution:** Validate a strict object with integer channel values in the 0â€“255 range, authorize the client, update each PWM output through the board adapter, and acknowledge the resulting color.
 
 ## Common mistakes
 
@@ -73,3 +73,4 @@ Accept a WebSocket color command and safely update all three channels.
 - Validate remote inputs and make shutdown safe.
 
 | Previous: [Chapter 104 - Connect a Pi Web Server to WebSockets](./104-connect-a-pi-web-server-to-websockets.md) | [Course home](../README.md) | Next: [Chapter 106 - Choose Raspberry Pi Components](./106-choose-raspberry-pi-components.md) |
+

@@ -1,4 +1,4 @@
-# Chapter 112 - Decrypt with Decipher APIs
+﻿# Chapter 112 - Decrypt with Decipher APIs
 
 | Previous: [Chapter 111 - Encrypt with Cipher APIs](./111-encrypt-with-cipher-apis.md) | [Course home](../README.md) | Next: [Chapter 113 - Exchange Keys with Diffie-Hellman](./113-exchange-keys-with-diffie-hellman.md) |
 
@@ -71,3 +71,4 @@ Add a safe decrypt wrapper that returns either plaintext or a generic failure.
 - Prefer established protocols and deliberate key management.
 
 | Previous: [Chapter 111 - Encrypt with Cipher APIs](./111-encrypt-with-cipher-apis.md) | [Course home](../README.md) | Next: [Chapter 113 - Exchange Keys with Diffie-Hellman](./113-exchange-keys-with-diffie-hellman.md) |
+
