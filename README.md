@@ -1,4 +1,4 @@
-﻿# Node.js Notes  Beginner-friendly Node.js study notes with original explanations, practical examples, and solved exercises and coding challenges. The path covers Node.js fundamentals, Express, databases, testing, production operations, and optional hardware projects.  **Course size:** 72 of 134 planned chapters.
+﻿# Node.js Notes  Beginner-friendly Node.js study notes with original explanations, practical examples, and solved exercises and coding challenges. The path covers Node.js fundamentals, Express, databases, testing, production operations, and optional hardware projects.  **Course size:** 73 of 134 planned chapters.
 - [Chapter 001 - Follow the Node.js Learning Roadmap](./chapters/001-follow-the-nodejs-learning-roadmap.md)
 - [Chapter 002 - Understand Node.js](./chapters/002-understand-nodejs.md)
 - [Chapter 003 - Set Up Node.js](./chapters/003-set-up-nodejs.md)
@@ -71,3 +71,4 @@
 - [Chapter 070 - Relate MongoDB Collections](./chapters/070-relate-mongodb-collections.md)
 - [Chapter 071 - Build a GraphQL API](./chapters/071-build-a-graphql-api.md)
 - [Chapter 072 - Add Realtime Events with Socket.IO](./chapters/072-add-realtime-events-with-socketio.md)
+- [Chapter 073 - Use WebSockets Directly](./chapters/073-use-websockets-directly.md)
