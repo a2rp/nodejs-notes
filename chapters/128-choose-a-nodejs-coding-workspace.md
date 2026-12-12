@@ -69,3 +69,7 @@ Create a reproducible starter workspace for a small script.
 
 | Previous: [Chapter 127 - Build Command Line Interfaces](./127-build-command-line-interfaces.md) | [Course home](../README.md) | Next: [Chapter 129 - Create a Node.js Server](./129-create-a-nodejs-server.md) |
 
+
+## References
+
+- [Visual Studio Code Node.js debugging](https://code.visualstudio.com/docs/nodejs/nodejs-debugging)

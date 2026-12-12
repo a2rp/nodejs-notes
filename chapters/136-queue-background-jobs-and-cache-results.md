@@ -192,3 +192,7 @@ Design an API that reads product details quickly and schedules a stock-low notif
 - Keep job payloads small and cache keys scoped to every input that changes the result.
 
 | Previous: [Chapter 135 - Harden Express APIs with Validation and Rate Limits](./135-harden-express-apis.md) | [Course home](../README.md) | Next: [Chapter 137 - Use Database Transactions and Migrations](./137-use-database-transactions-and-migrations.md) |
+
+## References
+
+- [BullMQ documentation](https://docs.bullmq.io/)

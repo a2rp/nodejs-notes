@@ -71,3 +71,7 @@ Write a function that groups words by their first lowercase letter.
 
 | Previous: [Chapter 130 - Check Your Knowledge with a Quiz](./130-check-your-knowledge-with-a-quiz.md) | [Course home](../README.md) | Next: [Chapter 132 - Solve Node.js Practice Problems](./132-solve-nodejs-practice-problems.md) |
 
+
+## References
+
+- [Node.js learning resources](https://nodejs.org/en/learn)

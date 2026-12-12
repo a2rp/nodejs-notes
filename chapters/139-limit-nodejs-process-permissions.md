@@ -137,3 +137,7 @@ Design a command that reads JSON files from `./input`, writes reports to `./repo
 - Test and document the exact runtime version, grants, and recovery behavior.
 
 | Previous: [Chapter 138 - Profile and Diagnose Node.js Applications](./138-profile-and-diagnose-nodejs.md) | [Course home](../README.md) | Next: Course complete |
+
+## References
+
+- [Node.js permission model](https://nodejs.org/api/permissions.html)

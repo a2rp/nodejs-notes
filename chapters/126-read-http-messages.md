@@ -74,3 +74,7 @@ Create a JSON request parser with a 100 KB cap.
 
 | Previous: [Chapter 125 - Build HTTP Responses](./125-build-http-responses.md) | [Course home](../README.md) | Next: [Chapter 127 - Create Command Line Interfaces](./127-build-command-line-interfaces.md) |
 
+
+## References
+
+- [HTTP API](https://nodejs.org/api/http.html)

@@ -172,3 +172,7 @@ Add a deliberate way for an operator to write a diagnostic report and log lightw
 - Record fatal failures, then restart safely instead of trusting a compromised process state.
 
 | Previous: [Chapter 137 - Use Database Transactions and Migrations](./137-use-database-transactions-and-migrations.md) | [Course home](../README.md) | Next: [Chapter 139 - Limit Node.js Process Permissions](./139-limit-nodejs-process-permissions.md) |
+
+## References
+
+- [Node.js diagnostics](https://nodejs.org/en/learn/diagnostics)

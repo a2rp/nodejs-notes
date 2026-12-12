@@ -71,3 +71,7 @@ Plan a four-week schedule for a beginner who can study five hours per week.
 
 | Previous: [Chapter 133 - Follow the Node.js Syllabus](./133-follow-the-nodejs-syllabus.md) | [Course home](../README.md) | Next: [Chapter 135 - Harden Express APIs with Validation and Rate Limits](./135-harden-express-apis.md) |
 
+
+## References
+
+- [Node.js learning resources](https://nodejs.org/en/learn)

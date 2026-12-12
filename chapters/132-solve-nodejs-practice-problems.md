@@ -73,3 +73,7 @@ Build a command-line JSON report tool with validation and a test.
 
 | Previous: [Chapter 131 - Practice with Solved Exercises](./131-practice-with-solved-exercises.md) | [Course home](../README.md) | Next: [Chapter 133 - Follow the Node.js Syllabus](./133-follow-the-nodejs-syllabus.md) |
 
+
+## References
+
+- [Node.js API documentation](https://nodejs.org/api/)

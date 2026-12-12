@@ -76,3 +76,7 @@ Map a simple task API to the syllabus sections it needs.
 
 | Previous: [Chapter 132 - Solve Node.js Practice Problems](./132-solve-nodejs-practice-problems.md) | [Course home](../README.md) | Next: [Chapter 134 - Follow a Node.js Study Plan](./134-follow-a-nodejs-study-plan.md) |
 
+
+## References
+
+- [Node.js learning resources](https://nodejs.org/en/learn)

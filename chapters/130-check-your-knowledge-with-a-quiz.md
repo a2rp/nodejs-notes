@@ -67,3 +67,7 @@ Create a 10-question review spanning modules, HTTP, promises, databases, tests, 
 
 | Previous: [Chapter 129 - Create a Node.js Server](./129-create-a-nodejs-server.md) | [Course home](../README.md) | Next: [Chapter 131 - Practice with Solved Exercises](./131-practice-with-solved-exercises.md) |
 
+
+## References
+
+- [Node.js learning resources](https://nodejs.org/en/learn)

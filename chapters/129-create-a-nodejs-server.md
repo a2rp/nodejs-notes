@@ -74,3 +74,7 @@ Add /health and a graceful shutdown signal.
 
 | Previous: [Chapter 128 - Choose a Node.js Coding Workspace](./128-choose-a-nodejs-coding-workspace.md) | [Course home](../README.md) | Next: [Chapter 130 - Check Your Knowledge with a Quiz](./130-check-your-knowledge-with-a-quiz.md) |
 
+
+## References
+
+- [HTTP API](https://nodejs.org/api/http.html)

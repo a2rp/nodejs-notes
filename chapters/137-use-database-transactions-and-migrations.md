@@ -190,3 +190,7 @@ Implement a transfer that cannot debit more than the available balance. Then pla
 - Plan for MySQL DDL behavior, partial failures, data backfills, and compatible deployments.
 
 | Previous: [Chapter 136 - Queue Background Jobs and Cache Results](./136-queue-background-jobs-and-cache-results.md) | [Course home](../README.md) | Next: [Chapter 138 - Profile and Diagnose Node.js Applications](./138-profile-and-diagnose-nodejs.md) |
+
+## References
+
+- [Knex migrations and transactions](https://knexjs.org/guide/migrations.html)

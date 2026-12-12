@@ -215,3 +215,7 @@ Create `POST /api/tasks` so it accepts only a JSON object with a trimmed title o
 - Use shared infrastructure for limits and state when an app runs in multiple processes.
 
 | Previous: [Chapter 134 - Follow a Node.js Study Plan](./134-follow-a-nodejs-study-plan.md) | [Course home](../README.md) | Next: [Chapter 136 - Queue Background Jobs and Cache Results](./136-queue-background-jobs-and-cache-results.md) |
+
+## References
+
+- [Express production security best practices](https://expressjs.com/en/advanced/best-practice-security.html)
