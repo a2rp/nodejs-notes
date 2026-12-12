@@ -70,3 +70,7 @@ Write a one-page decision record for a small JSON API.
 
 | Previous: [Chapter 040 - Keep Code Style Consistent](./040-keep-code-style-consistent.md) | [Course home](../README.md) | Next: [Chapter 042 - Build Your First Express App](./042-build-your-first-express-app.md) |
 
+
+## References
+
+- [Node.js web frameworks](https://nodejs.org/en/learn/getting-started/introduction-to-nodejs)

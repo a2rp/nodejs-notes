@@ -73,3 +73,7 @@ Design a route guard for an authenticated user's own task records.
 
 | Previous: [Chapter 044 - Design a REST API](./044-design-a-rest-api.md) | [Course home](../README.md) | Next: [Chapter 046 - Connect a Frontend to Node.js](./046-connect-a-frontend-to-nodejs.md) |
 
+
+## References
+
+- [OWASP REST Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html)

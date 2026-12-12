@@ -68,3 +68,7 @@ Create a tiny event-driven checkout flow that emits started, completed, and fail
 
 | Previous: [Chapter 026 - Parse and Build URLs](./026-parse-and-build-urls.md) | [Course home](../README.md) | Next: [Chapter 028 - Process Data with Streams](./028-process-data-with-streams.md) |
 
+
+## References
+
+- [Events API](https://nodejs.org/api/events.html)

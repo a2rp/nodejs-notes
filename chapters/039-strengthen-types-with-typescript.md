@@ -71,3 +71,7 @@ Model a paginated response generic over its item type.
 
 | Previous: [Chapter 038 - Add TypeScript to a Project](./038-add-typescript-to-a-project.md) | [Course home](../README.md) | Next: [Chapter 040 - Keep Code Style Consistent](./040-keep-code-style-consistent.md) |
 
+
+## References
+
+- [TypeScript Handbook](https://www.typescriptlang.org/docs/handbook/intro.html)

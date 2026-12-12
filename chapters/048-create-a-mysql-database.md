@@ -76,3 +76,7 @@ Write a setup script that creates a database only when missing and always closes
 
 | Previous: [Chapter 047 - Connect Node.js to MySQL](./047-connect-nodejs-to-mysql.md) | [Course home](../README.md) | Next: [Chapter 049 - Create a MySQL Table](./049-create-a-mysql-table.md) |
 
+
+## References
+
+- [MySQL CREATE DATABASE](https://dev.mysql.com/doc/refman/8.4/en/create-database.html)

@@ -70,3 +70,7 @@ Create a diagnostic helper that prints an object while redacting a password fiel
 
 | Previous: [Chapter 033 - Check Program Assumptions](./033-check-program-assumptions.md) | [Course home](../README.md) | Next: [Chapter 035 - Build Command Line Prompts](./035-build-command-line-prompts.md) |
 
+
+## References
+
+- [Utilities API](https://nodejs.org/api/util.html)

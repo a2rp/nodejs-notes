@@ -69,3 +69,7 @@ Transform a list of products into labels containing each name and price, while s
 
 | Previous: [Chapter 035 - Build Command Line Prompts](./035-build-command-line-prompts.md) | [Course home](../README.md) | Next: [Chapter 037 - Manage Child Processes](./037-manage-node-processes.md) |
 
+
+## References
+
+- [JavaScript reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference)

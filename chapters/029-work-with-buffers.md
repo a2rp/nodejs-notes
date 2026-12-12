@@ -69,3 +69,7 @@ Encode a 16-bit unsigned number into two bytes and decode it.
 
 | Previous: [Chapter 028 - Process Data with Streams](./028-process-data-with-streams.md) | [Course home](../README.md) | Next: [Chapter 030 - Protect Data with Crypto](./030-protect-data-with-crypto.md) |
 
+
+## References
+
+- [Buffer API](https://nodejs.org/api/buffer.html)

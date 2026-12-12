@@ -69,3 +69,7 @@ Write a tested helper that calculates the average of a non-empty array.
 
 | Previous: [Chapter 032 - Resolve Network Names with DNS](./032-resolve-network-names-with-dns.md) | [Course home](../README.md) | Next: [Chapter 034 - Build Command Line Prompts](./034-use-the-util-module.md) |
 
+
+## References
+
+- [Assert API](https://nodejs.org/api/assert.html)

@@ -72,3 +72,7 @@ Copy a large file using a read stream and write stream.
 
 | Previous: [Chapter 027 - Work with Events](./027-work-with-events.md) | [Course home](../README.md) | Next: [Chapter 029 - Work with Buffers](./029-work-with-buffers.md) |
 
+
+## References
+
+- [Streams API](https://nodejs.org/api/stream.html)

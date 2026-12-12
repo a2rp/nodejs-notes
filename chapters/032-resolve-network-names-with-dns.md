@@ -71,3 +71,7 @@ Write an async function that returns all IPv4 records for a host.
 
 | Previous: [Chapter 031 - Schedule Work with Timers](./031-schedule-work-with-timers.md) | [Course home](../README.md) | Next: [Chapter 033 - Check Program Assumptions](./033-check-program-assumptions.md) |
 
+
+## References
+
+- [DNS API](https://nodejs.org/api/dns.html)

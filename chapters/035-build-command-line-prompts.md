@@ -74,3 +74,7 @@ Build a prompt that repeatedly asks for a menu choice until the user enters 1, 2
 
 | Previous: [Chapter 034 - Use the util Module](./034-use-the-util-module.md) | [Course home](../README.md) | Next: [Chapter 036 - Use Modern JavaScript Features](./036-use-modern-javascript-features.md) |
 
+
+## References
+
+- [Readline API](https://nodejs.org/api/readline.html)

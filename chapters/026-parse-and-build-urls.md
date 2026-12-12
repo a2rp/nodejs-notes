@@ -68,3 +68,7 @@ Build a URL for a filtered list with status and page query values.
 
 | Previous: [Chapter 025 - Inspect the Operating System](./025-inspect-the-operating-system.md) | [Course home](../README.md) | Next: [Chapter 027 - Work with Events](./027-work-with-events.md) |
 
+
+## References
+
+- [URL API](https://nodejs.org/api/url.html)

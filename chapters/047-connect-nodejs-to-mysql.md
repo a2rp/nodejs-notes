@@ -76,3 +76,7 @@ Write a function that lists a user's tasks using a pool.
 
 | Previous: [Chapter 046 - Connect a Frontend to Node.js](./046-connect-a-frontend-to-nodejs.md) | [Course home](../README.md) | Next: [Chapter 048 - Create a MySQL Database](./048-create-a-mysql-database.md) |
 
+
+## References
+
+- [mysql2 documentation](https://sidorares.github.io/node-mysql2/docs)

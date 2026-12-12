@@ -74,3 +74,7 @@ Add request timing middleware that adds an X-Response-Time header.
 
 | Previous: [Chapter 042 - Build Your First Express App](./042-build-your-first-express-app.md) | [Course home](../README.md) | Next: [Chapter 044 - Design a REST API](./044-design-a-rest-api.md) |
 
+
+## References
+
+- [Express middleware guide](https://expressjs.com/en/guide/using-middleware.html)

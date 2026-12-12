@@ -73,3 +73,7 @@ Build a frontend function that submits a new task and displays validation errors
 
 | Previous: [Chapter 045 - Protect an API with Authentication](./045-protect-an-api-with-authentication.md) | [Course home](../README.md) | Next: [Chapter 047 - Connect Node.js to MySQL](./047-connect-nodejs-to-mysql.md) |
 
+
+## References
+
+- [CORS guide](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS)

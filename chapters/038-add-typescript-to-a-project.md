@@ -74,3 +74,7 @@ Create a typed function that accepts an array of numbers and returns the largest
 
 | Previous: [Chapter 037 - Manage Node.js Processes](./037-manage-node-processes.md) | [Course home](../README.md) | Next: [Chapter 039 - Strengthen Types with TypeScript](./039-strengthen-types-with-typescript.md) |
 
+
+## References
+
+- [TypeScript documentation](https://www.typescriptlang.org/docs/)

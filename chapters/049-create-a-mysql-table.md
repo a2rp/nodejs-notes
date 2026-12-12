@@ -71,3 +71,7 @@ Design a projects table with id, name, owner, and created timestamp.
 
 | Previous: [Chapter 048 - Create a MySQL Database](./048-create-a-mysql-database.md) | [Course home](../README.md) | Next: [Chapter 050 - Insert Rows into MySQL](./050-insert-rows-into-mysql.md) |
 
+
+## References
+
+- [MySQL CREATE TABLE](https://dev.mysql.com/doc/refman/8.4/en/create-table.html)

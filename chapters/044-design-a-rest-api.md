@@ -66,3 +66,7 @@ Design endpoints for listing, viewing, creating, updating, and deleting books.
 
 | Previous: [Chapter 043 - Add Express Middleware](./043-add-express-middleware.md) | [Course home](../README.md) | Next: [Chapter 045 - Protect an API with Authentication](./045-protect-an-api-with-authentication.md) |
 
+
+## References
+
+- [HTTP request methods](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods)

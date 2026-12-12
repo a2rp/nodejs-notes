@@ -71,3 +71,7 @@ Create an app with home and health routes and a not-found response.
 
 | Previous: [Chapter 041 - Choose a Node Framework](./041-choose-a-node-framework.md) | [Course home](../README.md) | Next: [Chapter 043 - Add Express Middleware](./043-add-express-middleware.md) |
 
+
+## References
+
+- [Express getting started](https://expressjs.com/en/starter/hello-world.html)

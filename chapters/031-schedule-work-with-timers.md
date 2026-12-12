@@ -70,3 +70,7 @@ Implement a cancellable pause that resolves after a duration or can be cancelled
 
 | Previous: [Chapter 030 - Protect Data with Crypto](./030-protect-data-with-crypto.md) | [Course home](../README.md) | Next: [Chapter 032 - Resolve Network Names with DNS](./032-resolve-network-names-with-dns.md) |
 
+
+## References
+
+- [Timers API](https://nodejs.org/api/timers.html)

@@ -73,3 +73,7 @@ Create a script that accepts a filename argument and reports a useful usage mess
 
 | Previous: [Chapter 036 - Use Modern JavaScript Features](./036-use-modern-javascript-features.md) | [Course home](../README.md) | Next: [Chapter 038 - Add TypeScript to a Project](./038-add-typescript-to-a-project.md) |
 
+
+## References
+
+- [Child process API](https://nodejs.org/api/child_process.html)

@@ -67,3 +67,7 @@ Create a function that inserts a task and returns its new id.
 
 | Previous: [Chapter 049 - Create a MySQL Table](./049-create-a-mysql-table.md) | [Course home](../README.md) | Next: [Chapter 051 - Read Rows from MySQL](./051-read-rows-from-mysql.md) |
 
+
+## References
+
+- [MySQL INSERT statement](https://dev.mysql.com/doc/refman/8.4/en/insert.html)
