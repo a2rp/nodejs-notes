@@ -76,3 +76,7 @@ Turn on an LED only while a debounced button is pressed.
 
 | Previous: [Chapter 101 - Blink an LED](./101-blink-an-led.md) | [Course home](../README.md) | Next: [Chapter 103 - Build a Flowing LED Pattern](./103-build-a-flowing-led-pattern.md) |
 
+
+## References
+
+- [Raspberry Pi GPIO documentation](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#gpio)

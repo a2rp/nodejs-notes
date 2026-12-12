@@ -76,3 +76,7 @@ Design a versioned ECDH handshake record.
 
 | Previous: [Chapter 113 - Exchange Keys with Diffie-Hellman](./113-exchange-keys-with-diffie-hellman.md) | [Course home](../README.md) | Next: [Chapter 115 - Create Cryptographic Hashes](./115-create-cryptographic-hashes.md) |
 
+
+## References
+
+- [ECDH API](https://nodejs.org/api/crypto.html#class-ecdh)

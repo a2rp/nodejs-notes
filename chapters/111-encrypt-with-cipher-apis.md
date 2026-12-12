@@ -73,3 +73,7 @@ Design an encrypted record format.
 
 | Previous: [Chapter 110 - Use Worker Threads Correctly](./110-use-worker-threads-correctly.md) | [Course home](../README.md) | Next: [Chapter 112 - Decrypt with Decipher APIs](./112-decrypt-with-decipher-apis.md) |
 
+
+## References
+
+- [Cipher API](https://nodejs.org/api/crypto.html#class-cipher)

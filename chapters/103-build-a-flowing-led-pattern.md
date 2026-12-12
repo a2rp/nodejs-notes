@@ -82,3 +82,7 @@ Create a forward-and-backward LED sweep that can be cancelled.
 
 | Previous: [Chapter 102 - Read a Button and Control an LED](./102-read-a-button-and-control-an-led.md) | [Course home](../README.md) | Next: [Chapter 104 - Connect a Pi Web Server to WebSockets](./104-connect-a-pi-web-server-to-websockets.md) |
 
+
+## References
+
+- [Raspberry Pi GPIO documentation](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#gpio)

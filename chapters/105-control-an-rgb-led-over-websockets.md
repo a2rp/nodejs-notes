@@ -74,3 +74,7 @@ Accept a WebSocket color command and safely update all three channels.
 
 | Previous: [Chapter 104 - Connect a Pi Web Server to WebSockets](./104-connect-a-pi-web-server-to-websockets.md) | [Course home](../README.md) | Next: [Chapter 106 - Choose Raspberry Pi Components](./106-choose-raspberry-pi-components.md) |
 
+
+## References
+
+- [WebSocket API](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API)

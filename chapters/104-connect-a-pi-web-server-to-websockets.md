@@ -70,3 +70,7 @@ Add an LED status event and an authorization check.
 
 | Previous: [Chapter 103 - Build a Flowing LED Pattern](./103-build-a-flowing-led-pattern.md) | [Course home](../README.md) | Next: [Chapter 105 - Control an RGB LED over WebSockets](./105-control-an-rgb-led-over-websockets.md) |
 
+
+## References
+
+- [WebSocket API](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API)

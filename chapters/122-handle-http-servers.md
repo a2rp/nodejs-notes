@@ -72,3 +72,7 @@ Implement a SIGTERM shutdown path for an HTTP server.
 
 | Previous: [Chapter 121 - Write File Streams](./121-write-file-streams.md) | [Course home](../README.md) | Next: [Chapter 123 - Reuse Connections with HTTP Agents](./123-reuse-connections-with-http-agents.md) |
 
+
+## References
+
+- [HTTP API](https://nodejs.org/api/http.html)

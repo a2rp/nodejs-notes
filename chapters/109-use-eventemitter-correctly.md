@@ -72,3 +72,7 @@ Create an emitter that reports job started, completed, and failed exactly once.
 
 | Previous: [Chapter 108 - Navigate the Built-In Module Reference](./108-navigate-the-built-in-module-reference.md) | [Course home](../README.md) | Next: [Chapter 110 - Use Worker Threads Correctly](./110-use-worker-threads-correctly.md) |
 
+
+## References
+
+- [Events API](https://nodejs.org/api/events.html)

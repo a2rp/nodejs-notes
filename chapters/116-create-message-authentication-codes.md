@@ -72,3 +72,7 @@ Design a signed webhook verifier.
 
 | Previous: [Chapter 115 - Create Cryptographic Hashes](./115-create-cryptographic-hashes.md) | [Course home](../README.md) | Next: [Chapter 117 - Sign Data with a Private Key](./117-sign-data-with-a-private-key.md) |
 
+
+## References
+
+- [HMAC API](https://nodejs.org/api/crypto.html#class-hmac)

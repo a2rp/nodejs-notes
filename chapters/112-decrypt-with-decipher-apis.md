@@ -72,3 +72,7 @@ Add a safe decrypt wrapper that returns either plaintext or a generic failure.
 
 | Previous: [Chapter 111 - Encrypt with Cipher APIs](./111-encrypt-with-cipher-apis.md) | [Course home](../README.md) | Next: [Chapter 113 - Exchange Keys with Diffie-Hellman](./113-exchange-keys-with-diffie-hellman.md) |
 
+
+## References
+
+- [Decipher API](https://nodejs.org/api/crypto.html#class-decipher)

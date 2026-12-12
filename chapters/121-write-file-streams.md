@@ -67,3 +67,7 @@ Copy a readable source to a destination while respecting backpressure.
 
 | Previous: [Chapter 120 - Read File Streams](./120-read-file-streams.md) | [Course home](../README.md) | Next: [Chapter 122 - Handle HTTP Servers](./122-handle-http-servers.md) |
 
+
+## References
+
+- [File system streams](https://nodejs.org/api/fs.html)

@@ -73,3 +73,7 @@ Describe a secure key agreement flow for a client and service.
 
 | Previous: [Chapter 112 - Decrypt with Decipher APIs](./112-decrypt-with-decipher-apis.md) | [Course home](../README.md) | Next: [Chapter 114 - Use Elliptic-Curve Diffie-Hellman](./114-use-elliptic-curve-diffie-hellman.md) |
 
+
+## References
+
+- [Diffie-Hellman API](https://nodejs.org/api/crypto.html#class-diffiehellman)

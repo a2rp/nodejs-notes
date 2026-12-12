@@ -73,3 +73,7 @@ Choose built-ins for reading JSON, building paths, and writing tests.
 
 | Previous: [Chapter 107 - Review with a Node.js Exam](./107-review-with-a-nodejs-exam.md) | [Course home](../README.md) | Next: [Chapter 109 - Use EventEmitter Correctly](./109-use-eventemitter-correctly.md) |
 
+
+## References
+
+- [Node.js API documentation](https://nodejs.org/api/)

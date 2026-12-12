@@ -70,3 +70,7 @@ Write a client that connects, sends one line, waits for a reply, then closes.
 
 | Previous: [Chapter 118 - Verify Signed Data](./118-verify-signed-data.md) | [Course home](../README.md) | Next: [Chapter 120 - Read File Streams](./120-read-file-streams.md) |
 
+
+## References
+
+- [Net API](https://nodejs.org/api/net.html)

@@ -68,3 +68,7 @@ Count lines in a large file without reading the whole file at once.
 
 | Previous: [Chapter 119 - Use Network Sockets](./119-use-network-sockets.md) | [Course home](../README.md) | Next: [Chapter 121 - Write File Streams](./121-write-file-streams.md) |
 
+
+## References
+
+- [File system streams](https://nodejs.org/api/fs.html)

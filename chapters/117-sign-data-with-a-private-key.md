@@ -70,3 +70,7 @@ Create a release-signing procedure.
 
 | Previous: [Chapter 116 - Create Message Authentication Codes](./116-create-message-authentication-codes.md) | [Course home](../README.md) | Next: [Chapter 118 - Verify Signed Data](./118-verify-signed-data.md) |
 
+
+## References
+
+- [Sign API](https://nodejs.org/api/crypto.html#class-sign)

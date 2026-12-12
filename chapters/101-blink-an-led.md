@@ -81,3 +81,7 @@ Blink an LED three times, pause, and repeat until cancelled.
 
 | Previous: [Chapter 100 - Understand GPIO Pins](./100-understand-gpio-pins.md) | [Course home](../README.md) | Next: [Chapter 102 - Read a Button and Control an LED](./102-read-a-button-and-control-an-led.md) |
 
+
+## References
+
+- [Raspberry Pi GPIO documentation](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#gpio)

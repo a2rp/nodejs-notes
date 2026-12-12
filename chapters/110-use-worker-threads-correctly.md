@@ -70,3 +70,7 @@ Design a worker pool API that rejects work after shutdown.
 
 | Previous: [Chapter 109 - Use EventEmitter Correctly](./109-use-eventemitter-correctly.md) | [Course home](../README.md) | Next: [Chapter 111 - Use Cipher APIs Safely](./111-encrypt-with-cipher-apis.md) |
 
+
+## References
+
+- [Worker threads API](https://nodejs.org/api/worker_threads.html)

@@ -67,3 +67,7 @@ Take a 30-minute closed-notes check: build and test one JSON endpoint.
 
 | Previous: [Chapter 106 - Choose Raspberry Pi Components](./106-choose-raspberry-pi-components.md) | [Course home](../README.md) | Next: [Chapter 108 - Navigate the Built-In Module Reference](./108-navigate-the-built-in-module-reference.md) |
 
+
+## References
+
+- [Node.js documentation](https://nodejs.org/docs/latest/api/)

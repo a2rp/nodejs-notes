@@ -70,3 +70,7 @@ Create a bill of materials for a button-controlled RGB project.
 
 | Previous: [Chapter 105 - Control an RGB LED over WebSockets](./105-control-an-rgb-led-over-websockets.md) | [Course home](../README.md) | Next: [Chapter 107 - Review with a Node.js Exam](./107-review-with-a-nodejs-exam.md) |
 
+
+## References
+
+- [Raspberry Pi hardware documentation](https://www.raspberrypi.com/documentation/computers/)

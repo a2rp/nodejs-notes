@@ -77,3 +77,7 @@ Configure a reusable HTTPS agent and plan its shutdown.
 
 | Previous: [Chapter 122 - Handle HTTP Servers](./122-handle-http-servers.md) | [Course home](../README.md) | Next: [Chapter 124 - Send HTTP Client Requests](./124-send-http-client-requests.md) |
 
+
+## References
+
+- [HTTP Agent](https://nodejs.org/api/http.html#class-httpagent)

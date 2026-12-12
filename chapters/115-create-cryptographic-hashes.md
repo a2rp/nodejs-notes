@@ -69,3 +69,7 @@ Hash a file incrementally without loading the whole file into memory.
 
 | Previous: [Chapter 114 - Use Elliptic-Curve Diffie-Hellman](./114-use-elliptic-curve-diffie-hellman.md) | [Course home](../README.md) | Next: [Chapter 116 - Create Message Authentication Codes](./116-create-message-authentication-codes.md) |
 
+
+## References
+
+- [Hash API](https://nodejs.org/api/crypto.html#class-hash)

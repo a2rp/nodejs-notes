@@ -69,3 +69,7 @@ Build a response helper for JSON success and error payloads.
 
 | Previous: [Chapter 124 - Send HTTP Client Requests](./124-send-http-client-requests.md) | [Course home](../README.md) | Next: [Chapter 126 - Read HTTP Messages](./126-read-http-messages.md) |
 
+
+## References
+
+- [HTTP ServerResponse](https://nodejs.org/api/http.html#class-httpserverresponse)

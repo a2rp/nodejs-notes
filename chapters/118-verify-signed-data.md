@@ -72,3 +72,7 @@ Verify a downloaded configuration before applying it.
 
 | Previous: [Chapter 117 - Sign Data with a Private Key](./117-sign-data-with-a-private-key.md) | [Course home](../README.md) | Next: [Chapter 119 - Work with Network Sockets](./119-use-network-sockets.md) |
 
+
+## References
+
+- [Verify API](https://nodejs.org/api/crypto.html#class-verify)
