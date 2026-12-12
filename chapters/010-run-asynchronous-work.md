@@ -110,3 +110,7 @@ if (!filename) {
 
 | Previous: [Chapter 009 - ](./009-follow-the-event-loop.md) | [Course home](../README.md) | Next: [Chapter 011 - Use Promises](./011-use-promises.md) |
 
+
+## References
+
+- [Asynchronous work in Node.js](https://nodejs.org/en/learn/asynchronous-work)

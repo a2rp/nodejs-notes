@@ -122,3 +122,7 @@ node hello.js Asha
 
 | Course home: [README](../README.md) | Next: [Chapter 002 - Understand Node.js](./002-understand-nodejs.md) |
 
+
+## References
+
+- [Node.js documentation](https://nodejs.org/docs/latest/api/)

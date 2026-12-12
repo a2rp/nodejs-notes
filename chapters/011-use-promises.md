@@ -104,3 +104,7 @@ Promise.all([loadProfile(), loadPreferences()])
 
 | Previous: [Chapter 010 - ](./010-run-asynchronous-work.md) | [Course home](../README.md) | Next: [Chapter 012 - Use Async and Await](./012-use-async-and-await.md) |
 
+
+## References
+
+- [Promises](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises)

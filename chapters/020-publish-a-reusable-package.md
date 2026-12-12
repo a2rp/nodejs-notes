@@ -68,3 +68,7 @@ Prepare a package checklist and inspect exactly which files would be included be
 
 | Previous: [Chapter 019 - Manage Project Dependencies](./019-manage-project-dependencies.md) | [Course home](../README.md) | Next: [Chapter 021 - Build an HTTP Server](./021-build-an-http-server.md) |
 
+
+## References
+
+- [Publishing packages](https://docs.npmjs.com/creating-and-publishing-unscoped-public-packages)

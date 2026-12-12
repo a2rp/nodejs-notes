@@ -73,3 +73,7 @@ Write a deployment checklist for an HTTPS endpoint.
 
 | Previous: [Chapter 021 - Build an HTTP Server](./021-build-an-http-server.md) | [Course home](../README.md) | Next: [Chapter 023 - Work with Files](./023-work-with-files.md) |
 
+
+## References
+
+- [HTTPS API](https://nodejs.org/api/https.html)

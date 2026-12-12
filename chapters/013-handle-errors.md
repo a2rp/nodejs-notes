@@ -103,3 +103,7 @@ function parseJson(text) {
 
 | Previous: [Chapter 012 - Use Async and Await](./012-use-async-and-await.md) | [Course home](../README.md) | Next: [Chapter 014 - Organize CommonJS Modules](./014-organize-commonjs-modules.md) |
 
+
+## References
+
+- [Errors in Node.js](https://nodejs.org/api/errors.html)

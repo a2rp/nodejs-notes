@@ -70,3 +70,7 @@ Create a notes utility that creates a file only if it does not exist, then reads
 
 | Previous: [Chapter 022 - Secure Traffic with HTTPS](./022-secure-traffic-with-https.md) | [Course home](../README.md) | Next: [Chapter 024 - Build Safe File Paths](./024-build-safe-file-paths.md) |
 
+
+## References
+
+- [File system API](https://nodejs.org/api/fs.html)

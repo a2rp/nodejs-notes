@@ -84,3 +84,7 @@ console.log({
 
 | Previous: [Chapter 004](./004-understand-javascript-requirements.md) | [Course home](../README.md) | Next: [Chapter 006 - Use the Command Line](./006-use-the-command-line.md) |
 
+
+## References
+
+- [Node.js versus the browser](https://nodejs.org/en/learn/getting-started/the-difference-between-nodejs-and-the-browser)

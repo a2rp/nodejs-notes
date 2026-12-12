@@ -105,3 +105,7 @@ node count-words.js learn Node today
 
 | Previous: [Chapter 005](./005-compare-node-and-the-browser.md) | [Course home](../README.md) | Next: [Chapter 007 - Understand V8](./007-understand-v8.md) |
 
+
+## References
+
+- [Node.js command-line options](https://nodejs.org/api/cli.html)

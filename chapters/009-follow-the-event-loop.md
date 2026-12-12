@@ -89,3 +89,7 @@ Typical output is sync, promise, timer. Keep event-loop examples small and do no
 
 | Previous: [Chapter 008 - ](./008-understand-node-architecture.md) | [Course home](../README.md) | Next: [Chapter 010 - Run Asynchronous Work](./010-run-asynchronous-work.md) |
 
+
+## References
+
+- [The Node.js event loop](https://nodejs.org/en/learn/asynchronous-work/event-loop-timers-and-nexttick)

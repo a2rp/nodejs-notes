@@ -68,3 +68,7 @@ Write a small diagnostic function that returns platform, architecture, CPU count
 
 | Previous: [Chapter 024 - Build Safe File Paths](./024-build-safe-file-paths.md) | [Course home](../README.md) | Next: [Chapter 026 - Parse and Build URLs](./026-parse-and-build-urls.md) |
 
+
+## References
+
+- [OS API](https://nodejs.org/api/os.html)

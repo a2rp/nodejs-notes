@@ -72,3 +72,7 @@ Run npm start or npm test. Scripts establish repeatable project commands.
 
 | Previous: [Chapter 015 - Use ECMAScript Modules](./015-use-ecmascript-modules.md) | [Course home](../README.md) | Next: [Chapter 017 - Understand package.json](./017-understand-package-json.md) |
 
+
+## References
+
+- [npm documentation](https://docs.npmjs.com/)

@@ -120,3 +120,7 @@ async function loadDashboard() {
 
 | Previous: [Chapter 011 - ](./011-use-promises.md) | [Course home](../README.md) | Next: [Chapter 013 - Handle Node.js Errors](./013-handle-errors.md) |
 
+
+## References
+
+- [async function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)

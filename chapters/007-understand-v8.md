@@ -84,3 +84,7 @@ console.log({
 
 | Previous: [Chapter 006 - ](./006-use-the-command-line.md) | [Course home](../README.md) | Next: [Chapter 008 - Understand Node.js Architecture](./008-understand-node-architecture.md) |
 
+
+## References
+
+- [V8 JavaScript engine](https://v8.dev/docs)

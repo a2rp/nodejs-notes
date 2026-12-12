@@ -69,3 +69,7 @@ Write a helper that accepts a simple filename and rejects directory traversal.
 
 | Previous: [Chapter 023 - Work with Files](./023-work-with-files.md) | [Course home](../README.md) | Next: [Chapter 025 - Inspect the Operating System](./025-inspect-the-operating-system.md) |
 
+
+## References
+
+- [Path API](https://nodejs.org/api/path.html)

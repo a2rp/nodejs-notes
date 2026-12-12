@@ -69,3 +69,7 @@ Design a repeatable workflow with start, dev, test, and lint commands.
 
 | Previous: [Chapter 017 - Understand package.json](./017-understand-package-json.md) | [Course home](../README.md) | Next: [Chapter 019 - Manage Project Dependencies](./019-manage-project-dependencies.md) |
 
+
+## References
+
+- [npm scripts](https://docs.npmjs.com/cli/using-npm/scripts)

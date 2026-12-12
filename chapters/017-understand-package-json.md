@@ -74,3 +74,7 @@ Create a package manifest for a command-line greeting tool with a useful name, v
 
 | Previous: [Chapter 016 - Work with npm](./016-work-with-npm.md) | [Course home](../README.md) | Next: [Chapter 018 - Create Useful npm Scripts](./018-create-useful-npm-scripts.md) |
 
+
+## References
+
+- [package.json fields](https://docs.npmjs.com/cli/configuring-npm/package-json)

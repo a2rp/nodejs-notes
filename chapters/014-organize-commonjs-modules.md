@@ -100,3 +100,7 @@ module.exports = { multiply, divide };
 
 | Previous: [Chapter 013 - Handle Errors](./013-handle-errors.md) | [Course home](../README.md) | Next: [Chapter 015 - Use ECMAScript Modules](./015-use-ecmascript-modules.md) |
 
+
+## References
+
+- [CommonJS modules](https://nodejs.org/api/modules.html)

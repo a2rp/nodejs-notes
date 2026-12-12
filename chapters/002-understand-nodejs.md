@@ -86,3 +86,7 @@ console.log("Hello, " + name + "!");
 
 | Previous: [Chapter 001 - Follow the Node.js Learning Roadmap](./001-follow-the-nodejs-learning-roadmap.md) | [Course home](../README.md) | Next: [Chapter 003 - Set Up Node.js](./003-set-up-nodejs.md) |
 
+
+## References
+
+- [About Node.js](https://nodejs.org/en/learn/getting-started/introduction-to-nodejs)

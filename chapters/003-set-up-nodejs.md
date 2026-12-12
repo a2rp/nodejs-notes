@@ -92,3 +92,7 @@ console.log("Folder:", process.cwd());
 
 | Previous: [Chapter 002](./002-understand-nodejs.md) | [Course home](../README.md) | Next: [Chapter 004 - Understand JavaScript Requirements](./004-understand-javascript-requirements.md) |
 
+
+## References
+
+- [Download Node.js](https://nodejs.org/en/download)

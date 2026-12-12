@@ -66,3 +66,7 @@ Audit a small project: identify direct dependencies, inspect why each is needed,
 
 | Previous: [Chapter 018 - Create Useful npm Scripts](./018-create-useful-npm-scripts.md) | [Course home](../README.md) | Next: [Chapter 020 - Publish a Reusable Package](./020-publish-a-reusable-package.md) |
 
+
+## References
+
+- [Managing dependencies](https://docs.npmjs.com/cli/using-npm/dependency-types)

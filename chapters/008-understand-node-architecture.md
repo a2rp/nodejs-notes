@@ -100,3 +100,7 @@ wait(500).then(() => console.log("Wait complete"));
 
 | Previous: [Chapter 007 - ](./007-understand-v8.md) | [Course home](../README.md) | Next: [Chapter 009 - Follow the Event Loop](./009-follow-the-event-loop.md) |
 
+
+## References
+
+- [Node.js documentation](https://nodejs.org/en/learn)

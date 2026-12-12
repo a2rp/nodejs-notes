@@ -103,3 +103,7 @@ console.log(summary);
 
 | Previous: [Chapter 003](./003-set-up-nodejs.md) | [Course home](../README.md) | Next: [Chapter 005 - Compare Node.js and the Browser](./005-compare-node-and-the-browser.md) |
 
+
+## References
+
+- [JavaScript guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
