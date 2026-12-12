@@ -76,3 +76,7 @@ Design a typed chat message protocol.
 
 | Previous: [Chapter 072 - Add Realtime Events with Socket.IO](./072-add-realtime-events-with-socketio.md) | [Course home](../README.md) | Next: [Chapter 074 - Debug Node.js Applications](./074-debug-nodejs-applications.md) |
 
+
+## References
+
+- [WebSocket API](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API)

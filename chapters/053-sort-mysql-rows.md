@@ -66,3 +66,7 @@ Allow sorting tasks by title or date from a query parameter.
 
 | Previous: [Chapter 052 - Filter MySQL Rows](./052-filter-mysql-rows.md) | [Course home](../README.md) | Next: [Chapter 054 - Delete MySQL Rows](./054-delete-mysql-rows.md) |
 
+
+## References
+
+- [MySQL ORDER BY](https://dev.mysql.com/doc/refman/8.4/en/order-by-optimization.html)

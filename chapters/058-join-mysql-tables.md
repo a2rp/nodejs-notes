@@ -69,3 +69,7 @@ List each project with its owner name, including projects whose owner is missing
 
 | Previous: [Chapter 057 - Limit MySQL Results](./057-limit-mysql-results.md) | [Course home](../README.md) | Next: [Chapter 059 - Connect Node.js to MongoDB](./059-connect-nodejs-to-mongodb.md) |
 
+
+## References
+
+- [MySQL JOIN syntax](https://dev.mysql.com/doc/refman/8.4/en/join.html)

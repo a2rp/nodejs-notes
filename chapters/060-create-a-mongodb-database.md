@@ -65,3 +65,7 @@ Write a setup function that ensures an email uniqueness index.
 
 | Previous: [Chapter 059 - Connect Node.js to MongoDB](./059-connect-nodejs-to-mongodb.md) | [Course home](../README.md) | Next: [Chapter 061 - Create a MongoDB Collection](./061-create-a-mongodb-collection.md) |
 
+
+## References
+
+- [MongoDB databases](https://www.mongodb.com/docs/manual/core/databases-and-collections/)

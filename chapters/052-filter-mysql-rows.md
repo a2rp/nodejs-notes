@@ -66,3 +66,7 @@ Add an optional search term safely to a task-list query.
 
 | Previous: [Chapter 051 - Read Rows from MySQL](./051-read-rows-from-mysql.md) | [Course home](../README.md) | Next: [Chapter 053 - Sort MySQL Rows](./053-sort-mysql-rows.md) |
 
+
+## References
+
+- [MySQL WHERE clause](https://dev.mysql.com/doc/refman/8.4/en/where-optimizations.html)

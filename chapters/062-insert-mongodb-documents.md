@@ -69,3 +69,7 @@ Write a function that inserts a validated task and returns its id.
 
 | Previous: [Chapter 061 - Create a MongoDB Collection](./061-create-a-mongodb-collection.md) | [Course home](../README.md) | Next: [Chapter 063 - Find MongoDB Documents](./063-find-mongodb-documents.md) |
 
+
+## References
+
+- [Insert documents](https://www.mongodb.com/docs/drivers/node/current/crud/insert/)

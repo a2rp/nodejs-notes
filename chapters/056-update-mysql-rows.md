@@ -67,3 +67,7 @@ Write an update function that changes a task title only for its owner.
 
 | Previous: [Chapter 055 - Remove a MySQL Table Safely](./055-remove-a-mysql-table-safely.md) | [Course home](../README.md) | Next: [Chapter 057 - Limit MySQL Results](./057-limit-mysql-results.md) |
 
+
+## References
+
+- [MySQL UPDATE statement](https://dev.mysql.com/doc/refman/8.4/en/update.html)

@@ -72,3 +72,7 @@ Design a query that lists a user's tasks with a bounded page size.
 
 | Previous: [Chapter 070 - Relate MongoDB Collections](./070-relate-mongodb-collections.md) | [Course home](../README.md) | Next: [Chapter 072 - Add Realtime Events with Socket.IO](./072-add-realtime-events-with-socketio.md) |
 
+
+## References
+
+- [GraphQL documentation](https://graphql.org/learn/)

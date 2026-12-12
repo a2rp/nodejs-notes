@@ -70,3 +70,7 @@ Implement a validated task:rename event with acknowledgement.
 
 | Previous: [Chapter 071 - Build a GraphQL API](./071-build-a-graphql-api.md) | [Course home](../README.md) | Next: [Chapter 073 - Use WebSockets Directly](./073-use-websockets-directly.md) |
 
+
+## References
+
+- [Socket.IO documentation](https://socket.io/docs/v4/)

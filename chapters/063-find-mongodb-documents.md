@@ -69,3 +69,7 @@ Write a paginated query for open tasks owned by a user.
 
 | Previous: [Chapter 062 - Insert MongoDB Documents](./062-insert-mongodb-documents.md) | [Course home](../README.md) | Next: [Chapter 064 - Query MongoDB Documents](./064-query-mongodb-documents.md) |
 
+
+## References
+
+- [Find documents](https://www.mongodb.com/docs/drivers/node/current/crud/query/retrieve/)

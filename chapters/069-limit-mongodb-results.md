@@ -67,3 +67,7 @@ Create a list helper with a default of 20 and a maximum of 100 results.
 
 | Previous: [Chapter 068 - Update MongoDB Documents](./068-update-mongodb-documents.md) | [Course home](../README.md) | Next: [Chapter 070 - Relate MongoDB Collections](./070-relate-mongodb-collections.md) |
 
+
+## References
+
+- [Limit query results](https://www.mongodb.com/docs/manual/reference/method/cursor.limit/)

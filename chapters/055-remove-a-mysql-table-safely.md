@@ -64,3 +64,7 @@ Write a safe migration checklist before removing a deprecated table.
 
 | Previous: [Chapter 054 - Delete MySQL Rows](./054-delete-mysql-rows.md) | [Course home](../README.md) | Next: [Chapter 056 - Update MySQL Rows](./056-update-mysql-rows.md) |
 
+
+## References
+
+- [MySQL DROP TABLE](https://dev.mysql.com/doc/refman/8.4/en/drop-table.html)

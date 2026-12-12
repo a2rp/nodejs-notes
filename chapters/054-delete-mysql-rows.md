@@ -67,3 +67,7 @@ Implement a delete function that reports whether a task existed.
 
 | Previous: [Chapter 053 - Sort MySQL Rows](./053-sort-mysql-rows.md) | [Course home](../README.md) | Next: [Chapter 055 - Remove a MySQL Table Safely](./055-remove-a-mysql-table-safely.md) |
 
+
+## References
+
+- [MySQL DELETE statement](https://dev.mysql.com/doc/refman/8.4/en/delete.html)

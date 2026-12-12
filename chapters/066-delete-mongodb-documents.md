@@ -67,3 +67,7 @@ Delete all completed tasks older than a chosen date for one owner.
 
 | Previous: [Chapter 065 - Sort MongoDB Documents](./065-sort-mongodb-documents.md) | [Course home](../README.md) | Next: [Chapter 067 - Remove a MongoDB Collection](./067-remove-a-mongodb-collection.md) |
 
+
+## References
+
+- [Delete documents](https://www.mongodb.com/docs/drivers/node/current/crud/delete/)

@@ -72,3 +72,7 @@ Create a test table for a price calculation.
 
 | Previous: [Chapter 074 - Debug Node.js Applications](./074-debug-nodejs-applications.md) | [Course home](../README.md) | Next: [Chapter 076 - Select Testing Approaches](./076-select-testing-approaches.md) |
 
+
+## References
+
+- [Node.js test runner](https://nodejs.org/api/test.html)

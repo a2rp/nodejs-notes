@@ -70,3 +70,7 @@ Build a repository function that returns a user's tasks.
 
 | Previous: [Chapter 050 - Insert Rows into MySQL](./050-insert-rows-into-mysql.md) | [Course home](../README.md) | Next: [Chapter 052 - Filter MySQL Rows](./052-filter-mysql-rows.md) |
 
+
+## References
+
+- [MySQL SELECT statement](https://dev.mysql.com/doc/refman/8.4/en/select.html)

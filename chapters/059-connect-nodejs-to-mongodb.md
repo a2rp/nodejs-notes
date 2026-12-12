@@ -76,3 +76,7 @@ Write a startup function that connects and returns the tasks collection.
 
 | Previous: [Chapter 058 - Join MySQL Tables](./058-join-mysql-tables.md) | [Course home](../README.md) | Next: [Chapter 060 - Create a MongoDB Database](./060-create-a-mongodb-database.md) |
 
+
+## References
+
+- [MongoDB Node.js driver](https://www.mongodb.com/docs/drivers/node/current/)

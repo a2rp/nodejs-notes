@@ -67,3 +67,7 @@ Implement a safe filter builder for optional status and minimum priority.
 
 | Previous: [Chapter 063 - Find MongoDB Documents](./063-find-mongodb-documents.md) | [Course home](../README.md) | Next: [Chapter 065 - Sort MongoDB Documents](./065-sort-mongodb-documents.md) |
 
+
+## References
+
+- [Query documents](https://www.mongodb.com/docs/manual/tutorial/query-documents/)

@@ -70,3 +70,7 @@ Implement a task-list query with a maximum page size of 50.
 
 | Previous: [Chapter 056 - Update MySQL Rows](./056-update-mysql-rows.md) | [Course home](../README.md) | Next: [Chapter 058 - Join MySQL Tables](./058-join-mysql-tables.md) |
 
+
+## References
+
+- [MySQL LIMIT clause](https://dev.mysql.com/doc/refman/8.4/en/select.html)
