@@ -69,3 +69,7 @@ Plan tests for creating and retrieving a task through an API.
 
 | Previous: [Chapter 075 - Test Node.js Code](./075-test-nodejs-code.md) | [Course home](../README.md) | Next: [Chapter 077 - Use the Built-In Test Runner](./077-use-the-built-in-test-runner.md) |
 
+
+## References
+
+- [Node.js testing guide](https://nodejs.org/en/learn/test-runner/introduction)

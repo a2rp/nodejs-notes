@@ -75,3 +75,7 @@ Design a CI workflow that runs lint, tests, and build.
 
 | Previous: [Chapter 080 - Separate Development and Production](./080-separate-development-and-production.md) | [Course home](../README.md) | Next: [Chapter 082 - Secure a Node.js Application](./082-secure-a-nodejs-application.md) |
 
+
+## References
+
+- [GitHub Actions documentation](https://docs.github.com/en/actions)

@@ -68,3 +68,7 @@ Test a form that creates a task and displays it in a list.
 
 | Previous: [Chapter 077 - Use the Built-In Test Runner](./077-use-the-built-in-test-runner.md) | [Course home](../README.md) | Next: [Chapter 079 - Configure Environments](./079-configure-environments.md) |
 
+
+## References
+
+- [Playwright documentation](https://playwright.dev/docs/intro)

@@ -73,3 +73,7 @@ Design health indicators for an API with a database and queue.
 
 | Previous: [Chapter 084 - Add Structured Logging](./084-add-structured-logging.md) | [Course home](../README.md) | Next: [Chapter 086 - Measure Node.js Performance](./086-measure-nodejs-performance.md) |
 
+
+## References
+
+- [Diagnostics Channel API](https://nodejs.org/api/diagnostics_channel.html)

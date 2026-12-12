@@ -73,3 +73,7 @@ Add an error logger that records an error name and message but never a token.
 
 | Previous: [Chapter 083 - Deploy a Modern Node.js App](./083-deploy-a-modern-nodejs-app.md) | [Course home](../README.md) | Next: [Chapter 085 - Observe Application Health](./085-observe-application-health.md) |
 
+
+## References
+
+- [Pino documentation](https://getpino.io/#/)

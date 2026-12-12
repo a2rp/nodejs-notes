@@ -73,3 +73,7 @@ Create a config loader that validates port and required service URL.
 
 | Previous: [Chapter 078 - Test Browser Flows with Playwright](./078-test-browser-flows-with-playwright.md) | [Course home](../README.md) | Next: [Chapter 080 - Separate Development and Production](./080-separate-development-and-production.md) |
 
+
+## References
+
+- [Node.js environment variables](https://nodejs.org/api/environment_variables.html)

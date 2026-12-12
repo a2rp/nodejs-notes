@@ -69,3 +69,7 @@ Plan a benchmark comparing JavaScript and a WebAssembly implementation.
 
 | Previous: [Chapter 090 - Design Microservices](./090-design-microservices.md) | [Course home](../README.md) | Next: [Chapter 092 - Build with HTTP2](./092-build-with-http2.md) |
 
+
+## References
+
+- [WebAssembly JavaScript API](https://developer.mozilla.org/en-US/docs/WebAssembly/JavaScript_interface)

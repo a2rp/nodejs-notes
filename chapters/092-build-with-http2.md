@@ -73,3 +73,7 @@ Plan how an application behind a proxy can support HTTP/2 safely.
 
 | Previous: [Chapter 091 - Use WebAssembly from Node.js](./091-use-webassembly-from-nodejs.md) | [Course home](../README.md) | Next: [Chapter 093 - Measure Runtime Performance](./093-measure-runtime-performance.md) |
 
+
+## References
+
+- [HTTP/2 API](https://nodejs.org/api/http2.html)

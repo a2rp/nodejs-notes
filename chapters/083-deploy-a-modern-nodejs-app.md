@@ -71,3 +71,7 @@ Create a production deployment checklist.
 
 | Previous: [Chapter 082 - Secure a Node.js Application](./082-secure-a-nodejs-application.md) | [Course home](../README.md) | Next: [Chapter 084 - Add Structured Logging](./084-add-structured-logging.md) |
 
+
+## References
+
+- [Node.js production best practices](https://nodejs.org/en/learn/getting-started/security-best-practices)

@@ -75,3 +75,7 @@ Create a TLS client checklist for an internal service.
 
 | Previous: [Chapter 094 - Use the VM Module Carefully](./094-use-the-vm-module-carefully.md) | [Course home](../README.md) | Next: [Chapter 096 - Build TCP Connections](./096-build-tcp-connections.md) |
 
+
+## References
+
+- [TLS API](https://nodejs.org/api/tls.html)

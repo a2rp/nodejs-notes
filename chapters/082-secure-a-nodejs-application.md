@@ -72,3 +72,7 @@ Create a security checklist for a JSON endpoint.
 
 | Previous: [Chapter 081 - Automate Checks with CI/CD](./081-automate-checks-with-ci-cd.md) | [Course home](../README.md) | Next: [Chapter 083 - Deploy a Modern Node.js App](./083-deploy-a-modern-nodejs-app.md) |
 
+
+## References
+
+- [OWASP Node.js Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Nodejs_Security_Cheat_Sheet.html)

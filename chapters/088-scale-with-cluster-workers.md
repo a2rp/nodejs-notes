@@ -72,3 +72,7 @@ Plan a cluster worker shutdown strategy.
 
 | Previous: [Chapter 087 - Run Child Processes](./087-run-child-processes.md) | [Course home](../README.md) | Next: [Chapter 089 - Use Worker Threads](./089-use-worker-threads.md) |
 
+
+## References
+
+- [Cluster API](https://nodejs.org/api/cluster.html)

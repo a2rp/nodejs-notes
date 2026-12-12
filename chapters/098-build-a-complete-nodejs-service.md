@@ -72,3 +72,7 @@ Plan a small task API from local setup through deployment.
 
 | Previous: [Chapter 097 - Compress Data with Zlib](./097-compress-data-with-zlib.md) | [Course home](../README.md) | Next: [Chapter 099 - Start with Raspberry Pi Projects](./099-start-raspberry-pi-projects.md) |
 
+
+## References
+
+- [Node.js documentation](https://nodejs.org/docs/latest/api/)

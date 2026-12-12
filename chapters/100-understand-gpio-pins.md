@@ -72,3 +72,7 @@ Create a safe GPIO setup checklist.
 
 | Previous: [Chapter 099 - Start Raspberry Pi Projects](./099-start-raspberry-pi-projects.md) | [Course home](../README.md) | Next: [Chapter 101 - Blink an LED](./101-blink-an-led.md) |
 
+
+## References
+
+- [Raspberry Pi GPIO documentation](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#gpio)

@@ -74,3 +74,7 @@ Design a worker pool for image resizing.
 
 | Previous: [Chapter 088 - Scale with Cluster Workers](./088-scale-with-cluster-workers.md) | [Course home](../README.md) | Next: [Chapter 090 - Design Microservices](./090-design-microservices.md) |
 
+
+## References
+
+- [Worker threads API](https://nodejs.org/api/worker_threads.html)

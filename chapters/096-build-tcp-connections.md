@@ -73,3 +73,7 @@ Design a newline-delimited command protocol with a maximum line length.
 
 | Previous: [Chapter 095 - Configure TLS Connections](./095-configure-tls-connections.md) | [Course home](../README.md) | Next: [Chapter 097 - Compress Data with Zlib](./097-compress-data-with-zlib.md) |
 
+
+## References
+
+- [Net API](https://nodejs.org/api/net.html)

@@ -74,3 +74,7 @@ Write tests for a function that accepts only positive integers.
 
 | Previous: [Chapter 076 - Select Testing Approaches](./076-select-testing-approaches.md) | [Course home](../README.md) | Next: [Chapter 078 - Test Browser Flows with Playwright](./078-test-browser-flows-with-playwright.md) |
 
+
+## References
+
+- [Node.js test runner](https://nodejs.org/api/test.html)

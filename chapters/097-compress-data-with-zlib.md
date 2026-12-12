@@ -75,3 +75,7 @@ Compress a file and verify the output can be decompressed.
 
 | Previous: [Chapter 096 - Build TCP Connections](./096-build-tcp-connections.md) | [Course home](../README.md) | Next: [Chapter 098 - Build a Complete Node.js Service](./098-build-a-complete-nodejs-service.md) |
 
+
+## References
+
+- [Zlib API](https://nodejs.org/api/zlib.html)

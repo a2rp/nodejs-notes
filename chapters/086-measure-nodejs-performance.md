@@ -69,3 +69,7 @@ Create a benchmark plan for an API endpoint.
 
 | Previous: [Chapter 085 - Observe Application Health](./085-observe-application-health.md) | [Course home](../README.md) | Next: [Chapter 087 - Run Child Processes](./087-run-child-processes.md) |
 
+
+## References
+
+- [Performance hooks API](https://nodejs.org/api/perf_hooks.html)

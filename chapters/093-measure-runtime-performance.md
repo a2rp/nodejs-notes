@@ -75,3 +75,7 @@ Instrument an API service's expensive operation.
 
 | Previous: [Chapter 092 - Build with HTTP2](./092-build-with-http2.md) | [Course home](../README.md) | Next: [Chapter 094 - Use the VM Module Carefully](./094-use-the-vm-module-carefully.md) |
 
+
+## References
+
+- [Performance hooks API](https://nodejs.org/api/perf_hooks.html)

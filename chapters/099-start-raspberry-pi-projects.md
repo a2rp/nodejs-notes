@@ -69,3 +69,7 @@ Plan a first Pi project that prints a sensor reading.
 
 | Previous: [Chapter 098 - Build a Complete Node.js Service](./098-build-a-complete-nodejs-service.md) | [Course home](../README.md) | Next: [Chapter 100 - Understand GPIO Pins](./100-understand-gpio-pins.md) |
 
+
+## References
+
+- [Raspberry Pi documentation](https://www.raspberrypi.com/documentation/)

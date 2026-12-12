@@ -73,3 +73,7 @@ Run a trusted helper program with one validated argument and a timeout.
 
 | Previous: [Chapter 086 - Measure Node.js Performance](./086-measure-nodejs-performance.md) | [Course home](../README.md) | Next: [Chapter 088 - Scale with Cluster Workers](./088-scale-with-cluster-workers.md) |
 
+
+## References
+
+- [Child process API](https://nodejs.org/api/child_process.html)

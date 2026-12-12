@@ -72,3 +72,7 @@ Design an order and inventory service interaction that tolerates a timeout.
 
 | Previous: [Chapter 089 - Use Worker Threads](./089-use-worker-threads.md) | [Course home](../README.md) | Next: [Chapter 091 - Use WebAssembly from Node.js](./091-use-webassembly-from-nodejs.md) |
 
+
+## References
+
+- [Node.js application architecture](https://nodejs.org/en/learn/getting-started/introduction-to-nodejs)

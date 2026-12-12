@@ -68,3 +68,7 @@ Choose an architecture for running untrusted code snippets.
 
 | Previous: [Chapter 093 - Measure Runtime Performance](./093-measure-runtime-performance.md) | [Course home](../README.md) | Next: [Chapter 095 - Configure TLS Connections](./095-configure-tls-connections.md) |
 
+
+## References
+
+- [VM API](https://nodejs.org/api/vm.html)
